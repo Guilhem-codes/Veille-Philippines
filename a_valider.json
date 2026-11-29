@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-11-28",
+ "mise_a_jour": "2026-11-29",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -885,6 +885,84 @@
    "lien": "https://philnews.ph/2026/11/28/3-hurt-after-rido-settlement-in-maguindanao-del-norte-ends-in-explosion-gunfire/",
    "autres_liens": [],
    "ajoute_le": "2026-11-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-28",
+   "date_incertaine": false,
+   "titre": "Navire de recherche chinois contesté au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Au large de Burgos, Ilocos Norte",
+   "lat": 18.5369,
+   "lng": 120.8492,
+   "resume": "La Garde côtière philippine a déployé un aéronef pour interpeller par radio le navire de recherche chinois Tan Suo Er Hao, opérant sans autorisation dans la zone économique exclusive philippine. Le navire a été localisé à environ 49 milles marins au nord-ouest de Burgos et n'a pas répondu aux injonctions.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA News Online / News / Nation",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011109/chinese-research-ship-spotted-anew-inside-ph-waters-off-ilocos-norte/story/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/videos/look-the-philippine-coast-guard-pcg-deployed-an-aircraft-on-nov-28-to-challenge/1687706426053209/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/abscbnNEWS/videos/watch-the-philippine-coast-guard-pcg-deployed-an-aircraft-on-saturday-november-2/1017890201365596/"
+    },
+    {
+     "media": "UA.NEWS",
+     "lien": "https://ua.news/en/dovkolo-svitu/filippini-zaiavili-pro-nezakonni-doslidzhennia-kitaiskogo-sudna-channel-newsasia"
+    },
+    {
+     "media": "X",
+     "lien": "https://x.com/MarioNawfal/status/2126905880281075785/video/1"
+    },
+    {
+     "media": "CNA",
+     "lien": "https://www.channelnewsasia.com/east-asia/philippines-challenges-chinese-vessel-over-illegal-survey-northern-province-6590451"
+    }
+   ],
+   "ajoute_le": "2026-11-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-27",
+   "date_incertaine": false,
+   "titre": "Retour du porte-avions chinois Liaoning en mer de Chine méridionale",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Le porte-avions chinois Liaoning a fait son retour en mer de Chine méridionale, marquant un mouvement militaire notable dans la région.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The Defence Blog",
+   "lien": "https://defence-blog.com/chinas-liaoning-aircraft-carrier-returns-to-south-china-sea/",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-29",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-27",
+   "date_incertaine": false,
+   "titre": "Meurtre d'un employé du MENRE-BARMM",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "BARMM",
+   "lat": null,
+   "lng": null,
+   "resume": "La police est à la recherche du meurtrier d'un employé du ministère de l'Environnement, des Ressources naturelles et de l'Énergie de la région autonome de Bangsamoro (MENRE-BARMM). Aucun détail supplémentaire n'a été fourni sur les circonstances de l'attaque.",
+   "incomplet": true,
+   "src": "A",
+   "info": "2",
+   "media": "Philippine News Agency",
+   "lien": "https://www.pna.gov.ph/article/police-hunt-for-killer-of-menre-barmm-employee",
+   "autres_liens": [],
+   "ajoute_le": "2026-11-29",
    "statut": "à vérifier"
   }
  ]

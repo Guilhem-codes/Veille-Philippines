@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-11-30",
+ "mise_a_jour": "2026-12-01",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -1230,6 +1230,190 @@
     }
    ],
    "ajoute_le": "2026-11-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-29",
+   "date_incertaine": false,
+   "titre": "Patrouilles aériennes chinoises au récif de Scarborough",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "Le commandement du théâtre sud de l'Armée populaire de libération chinoise a publié son bilan mensuel détaillant des missions de chasseurs et de bombardiers ainsi que des interceptions menées au large du récif de Scarborough. Cette présence militaire persistante vise les forces et aéronefs philippins dans la zone disputée.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "USNI News",
+   "lien": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
+   "autres_liens": [
+    {
+     "media": "USNI News",
+     "lien": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
+    }
+   ],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "L'AFP dément les patrouilles de combat chinoises près de Bajo de Masinloc",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Bajo de Masinloc",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "Les Forces armées des Philippines (AFP) ont démenti les affirmations chinoises concernant la tenue de patrouilles de préparation au combat près de Bajo de Masinloc, également connu sous le nom de récif de Scarborough.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "SunStar Publishing Inc.",
+   "lien": "https://www.sunstar.com.ph/manila/afp-denies-chinese-claim-of-combat-readiness-patrols-near-bajo-de-masinloc",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Navire de recherche chinois au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Burgos, Ilocos Norte",
+   "lat": 18.5333,
+   "lng": 120.85,
+   "resume": "La marine philippine a indiqué qu'un navire de recherche chinois repéré le 27 novembre naviguait toujours au nord-ouest de Burgos, dans la province d'Ilocos Norte. La Garde côtière philippine a envoyé un patrouilleur pour le défier, bien que des mers agitées aient initialement entravé cette intervention.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA News Online / News / Nation",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011299/chinese-research-vessel-still-near-ilocos-norte-ph-navy/story/",
+   "autres_liens": [
+    {
+     "media": "Inquirer.net",
+     "lien": "https://www.inquirer.net/497337/rough-seas-prevent-pcg-from-confronting-chinese-research-ship/"
+    },
+    {
+     "media": "GMA Network",
+     "lien": "https://www.gmanetwork.com/news/topstories/nation/1011203/pcg-sends-patrol-vessel-to-challenge-chinese-research-ship-off-ilocos-norte/story/"
+    },
+    {
+     "media": "The Defense Post",
+     "lien": "https://thedefensepost.com/2026/11/30/philippines-challenges-chinese-ship/"
+    }
+   ],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Manille dément les patrouilles chinoises près de Bajo de Masinloc",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Bajo de Masinloc",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "Les Forces armées des Philippines ont démenti lundi les affirmations de la Chine selon lesquelles son armée aurait mené des patrouilles de préparation au combat près de Bajo de Masinloc. La réclamation chinoise a été qualifiée de désinformation par les autorités philippines.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/pnagovph/photos/afp-denies-chinese-claim-of-combat-readiness-patrols-near-bajo-de-masinloc-manil/1577954194381029/",
+   "autres_liens": [
+    {
+     "media": "Daily Tribune",
+     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1hhS2p2S1dxMnp6TGYxV3pfcEM1dEdvVWtac2I5bUlNdGJPME12SkttM1ltSDM1dFE5VEJFYzBNb01UaDJwVzl6ZUdOcDgxYmVmcU1Vbm1HM1J5alQyT2ExUWIyc3hoLWZ1WWhQY1JDbHF1MWhLYW9vSXllZzJhMGxZenRqWDdMYXg1TEpkOXIzSldEakFJ?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Le groupe aéronaval du USS George Washington en mer de Chine méridionale",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Le groupe aéronaval dirigé par le porte-avions USS George Washington se trouve en mer de Chine méridionale à la suite d'opérations menées au Moyen-Orient. Des navires d'escorte, dont les destroyers USS John Finn, USS Milius et USS Higgins, l'accompagnent dans cette zone.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "USNI News",
+   "lien": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-29",
+   "date_incertaine": false,
+   "titre": "Affrontements entre factions musulmanes à Maguindanao del Norte",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Sultan Kudarat, Maguindanao del Norte",
+   "lat": 7.2333,
+   "lng": 124.2833,
+   "resume": "Deux groupes musulmans opposés se sont affrontés dimanche, entraînant le déplacement de centaines de familles défavorisées dans la ville de Sultan Kudarat, dans la province de Maguindanao del Norte.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/01/2573721/villagers-displaced-muslim-factions-clash",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Trois hommes armés tués lors d'un affrontement à Maguindanao del Norte",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Maguindanao del Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "Trois hommes armés ont été tués lors d'un nouvel affrontement armé dans la province de Maguindanao del Norte. Aucun détail supplémentaire n'a été fourni sur les forces impliquées dans cet accrochage.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2349562/3-gunmen-killed-in-fresh-clash-in-maguindanao-del-norte",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Déploiement d'un aéronef et d'un navire de guerre contre un navire de recherche chinois",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Les Philippines ont déployé un aéronef et un navire de guerre pour contrer la présence d'un navire de recherche chinois repéré à l'intérieur de la zone économique exclusive (ZEE) philippine pour la quatrième fois depuis mai 2025. La Garde côtière philippine a exprimé ses préoccupations concernant de potentiels travaux de cartographie des fonds marins non autorisés à des fins militaires.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Мілітарний",
+   "lien": "https://militarnyi.com/en/news/philippines-deploys-aircraft-and-warship-to-counter-chinese-research-vessel-s-illegal-maritime-research/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/abscbnNEWS/photos/the-philippine-coast-guard-pcg-has-monitored-a-chinese-research-vessel-inside-th/1789283243246924/"
+    },
+    {
+     "media": "United News Ph",
+     "lien": "https://www.unitednews.net.ph/en/article.php?post=127077"
+    }
+   ],
+   "ajoute_le": "2026-12-01",
    "statut": "à vérifier"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-01",
+ "mise_a_jour": "2026-12-02",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -1414,6 +1414,213 @@
     }
    ],
    "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Tir d'arme à feu dans une école à Maguindanao",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Un étudiant de 18 ans a été arrêté après avoir tiré avec une arme à feu à l'intérieur d'une école à Maguindanao del Sur. L'incident fait suite à des faits de harcèlement scolaire subis par le suspect.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/02/2574149/18-year-old-arrested-firing-gun-inside-maguindanao-school",
+   "autres_liens": [
+    {
+     "media": "The Manila Times",
+     "lien": "https://www.manilatimes.net/2026/12/02/regions/bullied-student-in-maguindanao-del-sur-held-for-campus-shooting/2481743"
+    },
+    {
+     "media": "ABS-CBN",
+     "lien": "https://news.abs-cbn.com/news/regions/2026/12/2/student-arrested-for-firing-gun-in-maguindanao-del-sur-school-1042"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Position ferme mais calme de Marcos sur la mer de Chine méridionale",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Philippines",
+   "lat": null,
+   "lng": null,
+   "resume": "Le président philippin Ferdinand Marcos Jr. a déclaré que le pays maintient une position à la fois « calme et ferme » dans l'exercice de ses droits souverains en mer de Chine méridionale. Il s'est exprimé lors de la 15e conférence générale du Conseil pour la coopération sécuritaire dans la région Asie-Pacifique.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/headlines/2026/12/02/2574073/marcos-maintains-calm-firmstance-west-philippine-sea",
+   "autres_liens": [
+    {
+     "media": "Manila Bulletin",
+     "lien": "https://mb.com.ph/2026/12/01/marcos-maintains-remaining-calm-but-firm-stance-on-west-philippine-sea"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/abscbnNEWS/photos/president-ferdinand-marcos-jr-says-the-philippines-remains-calm-and-firm-in-the/1790299519811963/"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Navire de recherche chinois au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "Le navire de recherche chinois Tan Suo Er Hao a été repéré à environ 94 milles nautiques au large d'Ilocos Norte, à l'intérieur de la zone économique exclusive (ZEE) philippine. La marine philippine continue de surveiller ses mouvements et ses activités.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/abscbnNEWS/photos/the-chinese-research-vessel-tan-suo-er-hao-remains-inside-the-philippine-exclusi/1790847276423854/",
+   "autres_liens": [
+    {
+     "media": "Philippine News Agency",
+     "lien": "https://www.pna.gov.ph/article/chinese-research-vessel-spotted-94-nautical-miles-off-ilocos-norte"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Les Philippines rejettent les patrouilles de combat chinoises au récif de Scarborough",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "Les Philippines ont officiellement rejeté les affirmations de la Chine concernant la réalisation de patrouilles de combat au niveau du récif de Scarborough en mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The Defense Post",
+   "lien": "https://thedefensepost.com/2026/12/01/philippines-china-claim-combat-patrols/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Un lycéen arrêté pour des tirs dans une école à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Datu Piang, Maguindanao del Sur",
+   "lat": 6.9744,
+   "lng": 124.4897,
+   "resume": "Un élève de 16 ou 18 ans en classe de première a été arrêté par la police après avoir tiré des coups de feu de manière indistincte à l'intérieur d'un établissement scolaire à Datu Piang. La police régionale du Bangsamoro a annoncé son intention de le poursuivre en justice.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer News",
+   "lien": "https://newsinfo.inquirer.net/2350737/barmm-police-to-charge-grade-11-student-who-fired-gun-in-school",
+   "autres_liens": [
+    {
+     "media": "Daily Tribune",
+     "lien": "https://tribune.net.ph/2026/12/02/grade-11-student-arrested-over-school-gunfire-in-maguindanao-del-sur"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/pnagovph/posts/grade-11-student-nabbed-for-firing-gun-inside-magsur-school-by-edwin-fernandez-c/1579940664182382/"
+    },
+    {
+     "media": "thechronicle.com.ph",
+     "lien": "https://thechronicle.com.ph/grade-11-student-arrested-for-allegedly-firing-gun-inside-maguindanao-del-sur-school/"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Un navire de recherche chinois détecté dans la ZEE au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "La marine philippine a indiqué qu'un navire de recherche chinois se trouve toujours à l'intérieur de la zone économique exclusive (ZEE) des Philippines, au large de la province d'Ilocos Norte.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "ABS-CBN",
+   "lien": "https://www.abs-cbn.com/news/nation/2026/12/1/chinese-research-vessel-still-inside-ph-eez-off-ilocos-norte-navy-1647",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Une sage-femme tuée et une infirmière blessée dans des attaques par armes à feu à Mindanao",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Centre de Mindanao",
+   "lat": null,
+   "lng": null,
+   "resume": "Une sage-femme a été tuée et une infirmière a été blessée lors d'attaques distinctes menées par des hommes armés dans le centre de Mindanao.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/11/30/2573700/midwife-slain-nurse-injured-central-mindanao-gun-attacks",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-30",
+   "date_incertaine": false,
+   "titre": "Un pasteur et son compagnon blessés par des tirs sur leur van dans le Cotabato du Nord",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato du Nord",
+   "lat": null,
+   "lng": null,
+   "resume": "Un pasteur et son compagnon ont été blessés après que des hommes armés ont ouvert le feu sur leur véhicule utilitaire dans la province de Cotabato du Nord.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-29",
+   "date_incertaine": true,
+   "titre": "Contestation d'un navire de recherche chinois par les Philippines",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Philippines",
+   "lat": null,
+   "lng": null,
+   "resume": "Les Philippines ont contesté la présence d'un navire de recherche chinois effectuant des relevés non autorisés dans leurs eaux territoriales.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "BusinessToday Malaysia",
+   "lien": "https://www.businesstoday.com.my/2026/11/29/philippines-challenges-chinese-vessel-over-unauthorised-survey-in-its-waters/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-02",
+ "mise_a_jour": "2026-12-03",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -1621,6 +1621,81 @@
    "lien": "https://www.businesstoday.com.my/2026/11/29/philippines-challenges-chinese-vessel-over-unauthorised-survey-in-its-waters/",
    "autres_liens": [],
    "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Tir par un lycéen à Datu Piang",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Datu Piang, Maguindanao del Sur",
+   "lat": 6.9739,
+   "lng": 124.4894,
+   "resume": "Un élève de 11e année a été arrêté après avoir prétendument tiré avec une arme à feu dans une école de Datu Piang, dans le Maguindanao del Sur. L'incident n'a pas fait de victimes mentionnées, mais a entraîné une intervention de la police et des mesures de prévention contre le harcèlement.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/03/2574223/shs-student-nabbed-firing-gun-school",
+   "autres_liens": [
+    {
+     "media": "Inquirer.net",
+     "lien": "https://newsinfo.inquirer.net/2351163/pnp-pushes-anti-bullying-drive-after-maguindanao-school-shooting"
+    },
+    {
+     "media": "ABS-CBN",
+     "lien": "https://www.abs-cbn.com/news/regions/2026/12/2/student-arrested-for-firing-gun-in-maguindanao-del-sur-school-1042"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": false,
+   "titre": "Baisse du nombre de navires chinois en mer de Chine méridionale en novembre",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "L'armée philippine a déclaré jeudi qu'environ 66 navires de guerre et garde-côtes chinois ont été observés à travers quatre caractéristiques maritimes clés de la mer de Chine méridionale en novembre. Ce chiffre est en baisse par rapport aux 80 navires enregistrés en octobre.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "GMA Network",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011548/chinese-ships-in-wps-down-to-66-in-november-2026-afp/story/?amp",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/pnagovph/posts/66-ships-detected-in-4-key-wps-features-in-november-afp-by-priam-nepomuceno-mani/1581057664070682/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/DailyGuardianPH/photos/the-armed-forces-of-the-philippines-reported-on-thursday-that-66-chinese-vessels/1603383385151772/"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Arrestation d'un élève après des tirs dans une école à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 1,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Un élève de 11e année a été arrêté après avoir tiré avec une arme à feu à l'intérieur d'une école située dans la province de Maguindanao del Sur.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA Network",
+   "lien": "https://www.gmanetwork.com/news/topstories/regions/1011442/grade-11-student-arrested-for-firing-gun-inside-maguindanao-del-sur-school/story/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
    "statut": "à vérifier"
   }
  ]

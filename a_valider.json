@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-04",
+ "mise_a_jour": "2026-12-05",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -1901,6 +1901,120 @@
    "lien": "https://news.abs-cbn.com/news/nation/2026/12/2/chinese-research-vessel-on-6th-day-inside-ph-eez-pcg-1804",
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Navire de recherche chinois dans la ZEE philippine",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Zone économique exclusive philippine",
+   "lat": null,
+   "lng": null,
+   "resume": "Le navire de recherche chinois Tan Suo Er Hao demeure depuis huit jours à l'intérieur de la zone économique exclusive philippine, selon les informations rapportées.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PTVph/videos/ptvnewstonight-chinese-research-vessel-tan-suo-er-hao-remains-inside-ph-eez-for-/1877460036623740/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/PTVph/videos/ptvnewstonight-chinese-research-vessel-tan-suo-er-hao-remains-inside-ph-eez-for/1877460036623740/"
+    }
+   ],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Navires chinois au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": 18.2005,
+   "lng": 120.5937,
+   "resume": "La garde côtière philippine a surveillé un troisième navire chinois rejoignant un navire de recherche et son escorte des garde-côtes chinois à l'intérieur de la ZEE philippine, au large de la province d'Ilocos Norte.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "thechronicle.com.ph",
+   "lien": "https://thechronicle.com.ph/pcg-monitors-another-vessel-joining-research-ship-china-coast-guard-off-ilocos-norte/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/photos/a-third-chinese-vessel-has-joined-a-chinese-research-ship-and-its-china-coast-gu/1814288320742817/"
+    }
+   ],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Déploiement de navires chinois et philippin au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Burgos, Ilocos Norte",
+   "lat": 18.5333,
+   "lng": 120.65,
+   "resume": "Le navire de recherche chinois Tan Suo Er Hao opère depuis huit jours dans la zone économique exclusive philippine, escorté par un navire des garde-côtes chinois et un bateau de la milice maritime. Le porte-parole des garde-côtes philippins pour la mer de Chine occidentale a indiqué que le navire BRP Teresa Magbanua a été déployé pour les contrer.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PTVph/photos/1621111053469491/",
+   "autres_liens": [
+    {
+     "media": "GMA Network",
+     "lien": "https://www.gmanetwork.com/news/topstories/nation/1011680/pcg-3rd-chinese-vessel-joins-research-ship-coast-guard-escort-off-ilocos-norte/story/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/PTVph/photos/1621111046802825/"
+    }
+   ],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": false,
+   "titre": "Renforcement de la sécurité après des affrontements armés à Maguindanao",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao",
+   "lat": null,
+   "lng": null,
+   "resume": "L'armée a renforcé la sécurité dans un village de Maguindanao à la suite de violents affrontements armés liés à des rivalités de clans.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "NewsLine Philippines",
+   "lien": "https://newsline.ph/military-tightens-security-in-maguindanao-village-after-deadly-clan-clashes/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Destruction d'armes à feu rendues à Maguindanao",
+   "cat": "terrestre",
+   "impact": 1,
+   "lieu": "Maguindanao",
+   "lat": null,
+   "lng": null,
+   "resume": "L'armée philippine a procédé à la destruction de fusils et de lance-grenades qui avaient été abandonnés ou rendus par des combattants à Maguindanao.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/04/2574624/army-destroys-surrendered-rifles-grenade-launchers-maguindanao/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-05",
    "statut": "à vérifier"
   }
  ]

@@ -990,25 +990,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Un pasteur et son compagnon blessés par des tirs sur une camionnette à North Cotabato",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "North Cotabato",
-   "lat": null,
-   "lng": null,
-   "resume": "Un pasteur et son compagnon ont été blessés après que des hommes armés ont ouvert le feu sur leur camionnette dans la province de North Cotabato.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer.net",
-   "lien": "https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato/amp",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-28",
    "date_incertaine": false,
    "titre": "Les garde-côtes philippins interpellent un navire de recherche chinois au large d'Ilocos Norte",

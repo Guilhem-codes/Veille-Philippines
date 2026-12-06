@@ -966,25 +966,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Mauvais temps empêchant un navire philippin de confronter un navire chinois",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Mer de Chine méridionale",
-   "lat": null,
-   "lng": null,
-   "resume": "Des conditions météorologiques défavorables ont empêché un navire des garde-côtes philippins de faire face à un navire chinois en mer de Chine méridionale.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer.net",
-   "lien": "https://www.inquirer.net/497229/bad-weather-prevents-ph-ship-from-confronting-chinese-vessel-pcg/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-29",
    "date_incertaine": false,
    "titre": "Patrouilles militaires chinoises près du récif de Scarborough",
@@ -1428,30 +1409,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Navire de recherche chinois au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Ilocos Norte",
-   "lat": null,
-   "lng": null,
-   "resume": "Le navire de recherche chinois Tan Suo Er Hao a été repéré à environ 94 milles nautiques au large d'Ilocos Norte, à l'intérieur de la zone économique exclusive (ZEE) philippine. La marine philippine continue de surveiller ses mouvements et ses activités.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/abscbnNEWS/photos/the-chinese-research-vessel-tan-suo-er-hao-remains-inside-the-philippine-exclusi/1790847276423854/",
-   "autres_liens": [
-    {
-     "media": "Philippine News Agency",
-     "lien": "https://www.pna.gov.ph/article/chinese-research-vessel-spotted-94-nautical-miles-off-ilocos-norte"
-    }
-   ],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Les Philippines rejettent les patrouilles de combat chinoises au récif de Scarborough",
    "cat": "diplo",
    "impact": 2,
@@ -1499,25 +1456,6 @@
    ],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Un navire de recherche chinois détecté dans la ZEE au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Au large d'Ilocos Norte",
-   "lat": null,
-   "lng": null,
-   "resume": "La marine philippine a indiqué qu'un navire de recherche chinois se trouve toujours à l'intérieur de la zone économique exclusive (ZEE) des Philippines, au large de la province d'Ilocos Norte.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "ABS-CBN",
-   "lien": "https://www.abs-cbn.com/news/nation/2026/12/1/chinese-research-vessel-still-inside-ph-eez-off-ilocos-norte-navy-1647",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-30",
@@ -1779,25 +1717,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Déclaration de Ferdinand Marcos Jr. sur la mer de Chine occidentale",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Philippines",
-   "lat": null,
-   "lng": null,
-   "resume": "Le président philippin Ferdinand Marcos Jr. a déclaré lors d'une conférence sur la sécurité que son pays restait calme mais ferme dans la protection de la mer de Chine occidentale.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/abscbnNEWS/posts/the-philippines-remains-calm-but-firm-in-protecting-the-west-philippine-sea-pres/1790966119745303/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-04",

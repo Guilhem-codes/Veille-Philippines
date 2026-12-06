@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-05",
+ "mise_a_jour": "2026-12-06",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -2015,6 +2015,126 @@
    "lien": "https://www.philstar.com/nation/2026/12/04/2574624/army-destroys-surrendered-rifles-grenade-launchers-maguindanao/amp/",
    "autres_liens": [],
    "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "Le navire des garde-côtes chinois CCG-4304 a usé d'actions dangereuses et coercitives, notamment en tirant des canons à eau contre le navire philippin BRP Teresa Magbanua. L'incident s'est produit dans les eaux au large d'Ilocos Norte alors que le navire philippin tentait de surveiller un navire de recherche scientifique chinois non autorisé.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/gmanews/photos/look-in-a-statement-the-national-task-force-for-the-west-philippine-sea-strongly/1816342280537421/",
+   "autres_liens": [
+    {
+     "media": "Manila Bulletin",
+     "lien": "https://mb.com.ph/2026/12/06/west-ph-sea-task-force-condemns-china-coast-guards-water-cannon-attacks-on-brp-teresa-magbanua"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/sunstardavaonews/videos/a-china-coast-guard-vessel-prevented-the-philippine-coast-guards-brp-teresa-magb/3757623604378238/"
+    },
+    {
+     "media": "Free Malaysia Today",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcWRkUkFobDNFekVkVTBzYy1paFNva0M1bXZ3bGNid25JNHNIaG1DRV94ekZOZlVqclRXd3NiaElrUzcwc2Yyb1VzUTNFdjM4Z2lHNTJfVFl3dEVsNk5xTnlncXNtMWxxVElBdktldWp5ay1lUy1tLXdTa0JUdkVoU0FMR3gzNGVBTmowUlZCdHRUbnl1UFZKMXB6a3VGckJRQjhOeFRRWHhmWTFDcVIwUjByOWN4WG5OeFBtc3dZOUFSQQ?oc=5"
+    },
+    {
+     "media": "Daily Tribune",
+     "lien": "https://tribune.net.ph/2026/12/06/unauthorized-entry-chinese-research-ship-in-ilocos-waters-condemned"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Condamnation américaine après l'incident des garde-côtes chinois",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "L'ambassadeur des États-Unis aux Philippines a publié une déclaration condamnant fermement les actions irresponsables et dangereuses de la Chine. Un navire des garde-côtes chinois avait visé par des canons à eau le navire philippin BRP Teresa Magbanua lors d'une mission visant à documenter un navire de recherche chinois.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PhilippineSTAR/photos/the-united-states-strongly-condemns-chinas-irresponsible-and-dangerous-actionsun/1724901136340425/",
+   "autres_liens": [
+    {
+     "media": "Manila Bulletin",
+     "lien": "https://mb.com.ph/2026/12/06/us-condemns-china-coast-guards-harassment-of-philippine-vessel-off-ilocos-norte"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Le BRP Teresa Magbanua visé par des canons à eau chinois au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "La Garde côtière chinoise a visé à deux reprises avec un canon à eau le navire philippin BRP Teresa Magbanua le samedi 5 décembre 2026. Le navire philippin documentait les activités non autorisées d'un navire de recherche chinois, le Tan Suo Er Hao, situé à 100 milles nautiques au nord-ouest d'Ilocos Norte. La force opérationnelle nationale pour la mer de Philippines occidentale (NTF-WPS) a condamné ces manœuvres dangereuses et coercitives qui ont mis en danger la vie de l'équipage.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/pnagovph/photos/ntf-wps-condemns-chinas-dangerous-coercive-actions-vs-pcg-vesselby-priam-f-nepom/1584390597070722/",
+   "autres_liens": [
+    {
+     "media": "Manila Bulletin",
+     "lien": "https://mb.com.ph/article/10947477/philippines/national/west-ph-sea-task-force-condemns-china-coast-guards-water-cannon-attacks-on-brp-teresa-magbanua"
+    },
+    {
+     "media": "Cebu Daily News",
+     "lien": "https://cebudailynews.inquirer.net/791462/ph-ship-hit-by-china-coast-guard-water-cannon-twice-in-a-day"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONDVxZElaVFZNZ0Ria2xwMnd6cUlzRFhpWnJtWFNUNkZkd1AzYWUxaWJEYnJYbnhGeEl2SkViZ0gxcXVEbUNhZ3QzQnVTbEpWcWladVZ0Ylgtc01xVmtaUFo5NTIwaDhtaU82bTdreVNNOVBsVFJsWTkzVVlzUXNfSkhUb0xQMERzUGpsRlpNaElYQmlKdEZWV25MR19vd19namNkV0hNcERMQlZrckdpbHNEbkdBaEZubnRTZDVlUjMxWWdrMDI0UmFIUUVCYnAxZjhJ?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Canon à eau chinois contre le BRP Teresa Magbanua au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "Les garde-côtes chinois ont tiré au canon à eau à deux reprises dans la même journée sur le BRP Teresa Magbanua, un navire des garde-côtes philippins. L'incident s'est produit dans les eaux au large de la province d'Ilocos Norte.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA News Online / News / Nation",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011763/china-blasts-water-cannon-at-brp-teresa-magbanua-off-ilocos-norte/story/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/photos/the-china-coast-guard-on-saturday-fired-a-water-cannon-at-the-brp-teresa-magbanu/1816956407142675/"
+    },
+    {
+     "media": "Inquirer.net",
+     "lien": "https://www.inquirer.net/498075/china-coast-guard-fires-water-cannon-at-ph-ship-twice-in-one-day/"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
    "statut": "à vérifier"
   }
  ]

@@ -1275,25 +1275,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Le groupe aéronaval du USS George Washington en mer de Chine méridionale",
-   "cat": "militaire",
-   "impact": 1,
-   "lieu": "Mer de Chine méridionale",
-   "lat": null,
-   "lng": null,
-   "resume": "Le groupe aéronaval dirigé par le porte-avions USS George Washington se trouve en mer de Chine méridionale à la suite d'opérations menées au Moyen-Orient. Des navires d'escorte, dont les destroyers USS John Finn, USS Milius et USS Higgins, l'accompagnent dans cette zone.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "USNI News",
-   "lien": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-29",
    "date_incertaine": false,
    "titre": "Affrontements entre factions musulmanes à Maguindanao del Norte",

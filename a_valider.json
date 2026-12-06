@@ -1428,34 +1428,6 @@
   {
    "date": "2026-12-01",
    "date_incertaine": false,
-   "titre": "Position ferme mais calme de Marcos sur la mer de Chine méridionale",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Philippines",
-   "lat": null,
-   "lng": null,
-   "resume": "Le président philippin Ferdinand Marcos Jr. a déclaré que le pays maintient une position à la fois « calme et ferme » dans l'exercice de ses droits souverains en mer de Chine méridionale. Il s'est exprimé lors de la 15e conférence générale du Conseil pour la coopération sécuritaire dans la région Asie-Pacifique.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Philstar.com",
-   "lien": "https://www.philstar.com/headlines/2026/12/02/2574073/marcos-maintains-calm-firmstance-west-philippine-sea",
-   "autres_liens": [
-    {
-     "media": "Manila Bulletin",
-     "lien": "https://mb.com.ph/2026/12/01/marcos-maintains-remaining-calm-but-firm-stance-on-west-philippine-sea"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/abscbnNEWS/photos/president-ferdinand-marcos-jr-says-the-philippines-remains-calm-and-firm-in-the/1790299519811963/"
-    }
-   ],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
    "titre": "Navire de recherche chinois au large d'Ilocos Norte",
    "cat": "incident",
    "impact": 1,
@@ -1845,25 +1817,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-02",
-   "date_incertaine": false,
-   "titre": "La Garde côtière défend l'initiative de transparence en mer de Chine occidentale",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Philippines",
-   "lat": null,
-   "lng": null,
-   "resume": "La Garde côtière philippine a défendu son initiative de transparence et a rejeté les accusations d'un universitaire chinois affirmant que Manille diffuse des vidéos modifiées concernant les incidents en mer.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/abscbnNEWS/photos/the-philippine-coast-guard-on-wednesday-defended-the-countrys-transparency-initi/1791896159652299/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-27",

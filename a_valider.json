@@ -1070,25 +1070,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "Découverte d'armes à feu après un affrontement à Maguindanao del Norte",
-   "cat": "terrestre",
-   "impact": 1,
-   "lieu": "Maguindanao del Norte",
-   "lat": null,
-   "lng": null,
-   "resume": "L'armée philippine a récupéré trois armes à feu sur le site d'un récent affrontement armé dans la province de Maguindanao del Norte.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer.net",
-   "lien": "https://newsinfo.inquirer.net/2349041/army-recovers-3-firearms-in-maguindanao-del-norte-clash-site",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-28",
    "date_incertaine": false,
    "titre": "Navire de recherche chinois contesté au large d'Ilocos Norte",
@@ -1294,34 +1275,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Déploiement d'un aéronef et d'un navire de guerre contre un navire de recherche chinois",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Mer de Chine méridionale",
-   "lat": null,
-   "lng": null,
-   "resume": "Les Philippines ont déployé un aéronef et un navire de guerre pour contrer la présence d'un navire de recherche chinois repéré à l'intérieur de la zone économique exclusive (ZEE) philippine pour la quatrième fois depuis mai 2025. La Garde côtière philippine a exprimé ses préoccupations concernant de potentiels travaux de cartographie des fonds marins non autorisés à des fins militaires.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Мілітарний",
-   "lien": "https://militarnyi.com/en/news/philippines-deploys-aircraft-and-warship-to-counter-chinese-research-vessel-s-illegal-maritime-research/",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/abscbnNEWS/photos/the-philippine-coast-guard-pcg-has-monitored-a-chinese-research-vessel-inside-th/1789283243246924/"
-    },
-    {
-     "media": "United News Ph",
-     "lien": "https://www.unitednews.net.ph/en/article.php?post=127077"
-    }
-   ],
-   "ajoute_le": "2026-12-01",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Tir d'arme à feu dans une école à Maguindanao",
@@ -1399,44 +1352,6 @@
    ],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Une sage-femme tuée et une infirmière blessée dans des attaques par armes à feu à Mindanao",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Centre de Mindanao",
-   "lat": null,
-   "lng": null,
-   "resume": "Une sage-femme a été tuée et une infirmière a été blessée lors d'attaques distinctes menées par des hommes armés dans le centre de Mindanao.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Philstar.com",
-   "lien": "https://www.philstar.com/nation/2026/11/30/2573700/midwife-slain-nurse-injured-central-mindanao-gun-attacks",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Un pasteur et son compagnon blessés par des tirs sur leur van dans le Cotabato du Nord",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Cotabato du Nord",
-   "lat": null,
-   "lng": null,
-   "resume": "Un pasteur et son compagnon ont été blessés après que des hommes armés ont ouvert le feu sur leur véhicule utilitaire dans la province de Cotabato du Nord.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer.net",
-   "lien": "https://newsinfo.inquirer.net/2349268/pastor-companion-hurt-as-gunmen-fire-at-van-in-north-cotabato",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-29",

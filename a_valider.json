@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-06",
+ "mise_a_jour": "2026-12-07",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -1827,6 +1827,260 @@
     }
    ],
    "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-05",
+   "date_incertaine": false,
+   "titre": "Retrait de navires de recherche chinois après un incident au canon à eau",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": 18.2045,
+   "lng": 120.5717,
+   "resume": "Trois navires de recherche chinois surveillés dans la zone économique exclusive philippine au large d'Ilocos Norte ont quitté les lieux après un incident de canon à eau survenu le 5 décembre impliquant les garde-côtes chinois contre un cutter philippin. Le porte-parole des garde-côtes philippins a indiqué que l'exposition de ces recherches illégales avait conduit au retrait des navires.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA News Online / News / Nation",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011885/chinese-research-ships-retreat-after-dec-5-water-cannon-incident-pcg/story/",
+   "autres_liens": [
+    {
+     "media": "The Maritime Executive",
+     "lien": "https://maritime-executive.com/article/china-coast-guard-water-cannons-a-philippine-cutter-off-luzon"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/photos/three-chinese-research-and-test-vessels-are-being-monitored-by-the-philippine-co/1818924856945830/"
+    },
+    {
+     "media": "Manila Bulletin",
+     "lien": "https://mb.com.ph/2026/12/07/napaalis-na-sa-wakas-tarriela-says-exposure-of-illegal-chinese-research-in-philippine-eez-led-to-vessels-withdrawal"
+    }
+   ],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Protestation diplomatique des Philippines contre la Chine",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Manille",
+   "lat": 14.5995,
+   "lng": 120.9842,
+   "resume": "Le ministère des Affaires étrangères des Philippines a déposé une note de protestation diplomatique formelle auprès de l'ambassade de Chine à Manille. Cette démarche fait suite aux actions jugées dangereuses et coercitives des garde-côtes chinois.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/sunstardavaonews/photos/ph-files-diplomatic-protest-vs-chinathe-department-of-foreign-affairs-dfa-has-lo/1653860026782206/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Utilisation de canons à eau par la Chine contre un navire des garde-côtes philippins au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "La Chine a défendu l'utilisation de canons à eau par ses garde-côtes contre un navire des garde-côtes philippins (le BRP Teresa Magbanua) au large d'Ilocos Norte. Pékin a affirmé que ses opérations étaient légitimes, tandis que les Philippines ont dénoncé une confrontation dangereuse dans leur zone économique exclusive.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/gmanews/photos/china-on-sunday-defended-its-use-of-water-cannons-against-a-philippine-coast-gua/1817463173758665/",
+   "autres_liens": [
+    {
+     "media": "GMA Network",
+     "lien": "https://www.gmanetwork.com/news/topstories/nation/1011885/chinese-research-ships-retreat-after-dec-5-water-cannon-incident-pcg/story/"
+    },
+    {
+     "media": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+     "lien": "https://thediplomat.com/2026/12/philippines-claims-chinese-vessel-fired-water-cannons-during-confrontation-off-luzon/"
+    }
+   ],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Protestation diplomatique formelle des Philippines contre la Chine",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Manille",
+   "lat": 14.5995,
+   "lng": 120.9842,
+   "resume": "Le ministère des Affaires étrangères des Philippines a confirmé qu'une note de protestation diplomatique formelle avait été déposée auprès de l'ambassade de Chine à Manille. Cette action fait suite aux agissements reprochés aux garde-côtes chinois à l'encontre des garde-côtes philippins.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/gmanews/posts/the-department-of-foreign-affairs-dfa-confirmed-that-a-formal-diplomatic-protest/1818000270371622/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Condamnation par les Philippines et les États-Unis des manœuvres chinoises en mer de Chine méridionale",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Les Philippines et les États-Unis ont condamné les agissements et les manœuvres dangereuses menées par les garde-côtes chinois en mer de Chine méridionale. Cette déclaration conjointe intervient après de nouveaux incidents impliquant des canons à eau.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "BusinessWorld",
+   "lien": "https://bworldonline.com/the-nation/2026/12/06/798985/philippines-and-us-condemn-china-coast-guard-over-dangerous-maneuvers-in-scs/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Embuscade et explosion à Maguindanao del Norte",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "Une embuscade suivie d'une explosion a endommagé un véhicule à Maguindanao del Norte. L'attaque a fait trois blessés.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/06/2574990/3-wounded-ambush-explosion-damages-vehicle-maguindanao-del-norte/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Navires de recherche chinois dans la ZEE philippine",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Au large d'Ilocos Norte et de Batanes",
+   "lat": null,
+   "lng": null,
+   "resume": "Les garde-côtes philippins surveillent la présence de trois navires de recherche et d'essai chinois opérant dans la zone économique exclusive (ZEE) philippine, au large d'Ilocos Norte et des Batanes.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA News Online / News / Nation",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011857/3-chinese-research-test-vessels-within-philippine-eez-philippine-coast-guard/story/",
+   "autres_liens": [
+    {
+     "media": "ABS-CBN",
+     "lien": "https://www.abs-cbn.com/news/nation/2026/12/6/3-chinese-research-vessels-now-present-in-philippine-eez-says-ph-coast-guard-2136"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/rapplerdotcom/posts/the-philippine-coast-guard-says-at-least-three-chinese-research-and-test-vessels/1721933279968733/"
+    }
+   ],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-06",
+   "date_incertaine": false,
+   "titre": "Affrontements entre factions du MILF dans la BARMM",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Tugunan, SGA-BARMM",
+   "lat": null,
+   "lng": null,
+   "resume": "Des hostilités armées ont éclaté entre des groupes rivaux appartenant à différentes unités des forces armées moros (BIAF) dans la zone géographique spéciale de la région autonome de Bangsamoro. Les combats ont provoqué le déplacement de 200 familles.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer News",
+   "lien": "https://newsinfo.inquirer.net/2353272/infighting-erupts-among-milf-members-in-sga-barmm",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Actions coercitives des garde-côtes chinois contre le BRP Teresa Magbanua",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "La Task Force nationale pour la mer de Chine occidentale a dénoncé les actions dangereuses et coercitives du navire des garde-côtes chinois CCG-4304 à l'encontre du patrouilleur philippin BRP Teresa Magbanua. Le navire chinois a notamment eu recours à un canon à eau le 5 décembre 2026.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/sunstardavaonews/photos/the-national-task-force-for-the-west-philippine-sea-has-denounced-what-it-descri/1652842353550640/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/abscbnNEWS/photos/the-philippine-coast-guard-pcg-is-now-monitoring-three-chinese-maritime-vessels-/1799620788879836/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/videos/pcg-spokesperson-for-the-west-philippine-sea-rear-admiral-jay-tarriela-shared-vi/1783063006512927/"
+    }
+   ],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Protestation diplomatique des Philippines contre la Chine",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Manille",
+   "lat": null,
+   "lng": null,
+   "resume": "Le ministère des Affaires étrangères philippin a déposé une note de protestation officielle auprès de l'ambassade de Chine à Manille. Cette démarche fait suite aux actions jugées dangereuses et coercitives des garde-côtes chinois en mer.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNakphMGstTzRLTFFxeDlBUkRxbGMyVzFieDlZY25nWGNtM3gwekcxaDlsbVpLNkNtejYxUUJPVWZfaFl1TlQ1SWR6ZV9vSHdVS0dYVWsyaUtSNjNjalBKV1ByMzBmOTYzRGpjTDJmTnB6NzlIYzlQdXh2clRETkRINEZORklYdVkxa3ZOV1U5djl1Z1p5N1J4TXFZdnkzMUc1TDJzYWNZdTRIUkF1eHhFUlpiRE1IU05NT3V3eVZkN3c2MUdnV3lWeHJzc3FydWZxSWRKN3FEa0ZpaTllUTIw?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-05",
+   "date_incertaine": false,
+   "titre": "Utilisation d'un canon à eau par un navire des gardes-côtes chinois contre un navire philippin au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Ilocos Norte",
+   "lat": 18.2001,
+   "lng": 120.894,
+   "resume": "Un navire des gardes-côtes chinois (CCG-4304) a utilisé son canon à eau à deux reprises contre le navire des gardes-côtes philippins BRP Teresa Magbanua dans les eaux au large d'Ilocos Norte. L'Union européenne aux Philippines a publié une déclaration à la suite de cet incident maritime.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/gmanews/posts/look-the-european-union-in-the-philippines-issued-a-statement-following-the-late/1818308720340777/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/posts/pcg-spokesperson-for-the-west-philippine-sea-rear-admiral-jay-tarriela-shared-vi/1817528247085491/"
+    }
+   ],
+   "ajoute_le": "2026-12-07",
    "statut": "à vérifier"
   }
  ]

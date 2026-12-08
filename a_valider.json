@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-07",
+ "mise_a_jour": "2026-12-08",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -2081,6 +2081,127 @@
     }
    ],
    "ajoute_le": "2026-12-07",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Résolution de deux affaires de fusillades à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "La police a rapidement réagi pour élucider deux affaires de fusillades survenues dans la province de Maguindanao del Sur. Les autorités ont pris en charge les dossiers afin de traduire les responsables en justice.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Philippine News Agency",
+   "lien": "https://www.pna.gov.ph/article/swift-police-response-solves-two-maguindanao-sur-shootings",
+   "autres_liens": [
+    {
+     "media": "thechronicle.com.ph",
+     "lien": "https://thechronicle.com.ph/swift-police-action-leads-to-resolution-of-two-shooting-cases-in-maguindanao-del-sur/"
+    }
+   ],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Affrontements entre familles rivales dans la BARMM",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "SGA-BARMM",
+   "lat": null,
+   "lng": null,
+   "resume": "Environ un millier de civils ont dû fuir leurs foyers à la suite d'affrontements armés opposant des familles rivales dans la zone géographique spéciale de la BARMM. Aucune victime n'est précisée dans le rapport initial, mais les déplacements de population sont importants.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Philippine News Agency",
+   "lien": "https://www.pna.gov.ph/article/1k-civilians-flee-clashes-between-rival-families-in-sga-barmm",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Fusillades à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Datu Paglas et Buluan, Maguindanao del Sur",
+   "lat": 6.7833,
+   "lng": 124.8333,
+   "resume": "Deux fusillades distinctes ont eu lieu lundi soir dans les villes de Datu Paglas et Buluan, dans le Maguindanao del Sur. Un membre de la Barangay Peace Action Team a été arrêté après avoir prétendument tiré sur un adolescent de 14 ans à Datu Paglas, tandis qu'un suspect est mort dans l'autre incident.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/pnagovph/photos/swift-police-response-solves-two-maguindanao-sur-shootings-by-edwin-fernandezcot/1586870830156032/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Protestation diplomatique après une attaque au canon à eau en mer de Chine méridionale",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": 18.2045,
+   "lng": 120.8752,
+   "resume": "Le ministère philippin des Affaires étrangères a déposé une protestation diplomatique officielle auprès de l'ambassade de Chine à Manille après une attaque au canon à eau et des manœuvres dangereuses des gardes-côtes chinois contre un navire philippin au large d'Ilocos Norte. L'incident s'est produit alors que les garde-côtes philippins menaient une opération contre un navire de recherche scientifique chinois non autorisé dans la zone économique exclusive des Philippines.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PhilippineSTAR/photos/the-philippines-calls-on-china-to-immediately-cease-and-desist-from-these-unlawf/1725418942955311/",
+   "autres_liens": [
+    {
+     "media": "Daily Tribune",
+     "lien": "https://tribune.net.ph/2026/12/07/us-kinondena-ang-muling-pangha-haras-ng-china"
+    },
+    {
+     "media": "Daily Tribune",
+     "lien": "https://tribune.net.ph/2026/12/07/ang-atin-ay-atin-palace-stands-firm-after-china-coast-guard-incident"
+    },
+    {
+     "media": "AsiaOne.com",
+     "lien": "https://www.asiaone.com/asia/china-fires-water-cannon-philippine-vessel-south-china-sea"
+    },
+    {
+     "media": "GMA Network",
+     "lien": "https://www.gmanetwork.com/news/topstories/nation/1011885/chinese-research-ships-retreat-after-dec-5-water-cannon-incident-pcg/story/?amp"
+    },
+    {
+     "media": "Daily Tribune",
+     "lien": "https://tribune.net.ph/2026/12/05/chinese-ship-trains-water-cannon-at-brp-magbanua"
+    }
+   ],
+   "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Affrontement armé dans la zone spéciale géographique de la BARMM",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "SGA-BARMM",
+   "lat": null,
+   "lng": null,
+   "resume": "Un affrontement armé a provoqué le déplacement d'environ 1 000 personnes dans la zone spéciale géographique de la région autonome de Bangsamoro en Mindanao musulmane (SGA-BARMM).",
+   "incomplet": true,
+   "src": "B",
+   "info": "2",
+   "media": "The Manila Times",
+   "lien": "https://www.manilatimes.net/2026/12/08/regions/armed-clash-displaces-1000-in-sga-barmm/2485163/amp",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-08",
    "statut": "à vérifier"
   }
  ]

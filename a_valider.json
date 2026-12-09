@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-08",
+ "mise_a_jour": "2026-12-09",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -2202,6 +2202,132 @@
    "lien": "https://www.manilatimes.net/2026/12/08/regions/armed-clash-displaces-1000-in-sga-barmm/2485163/amp",
    "autres_liens": [],
    "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Tueur à gage tué et complice blessé à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Buluan, Maguindanao del Sur",
+   "lat": 6.7167,
+   "lng": 124.8167,
+   "resume": "Un prétendu tueur à gage a été tué et son complice a été blessé lors d'une fusillade avec des policiers à Buluan, dans la province de Maguindanao del Sur, lundi.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/09/2575535/contract-killer-slain-maguindanao-shootout",
+   "autres_liens": [
+    {
+     "media": "Philstar.com",
+     "lien": "https://www.philstar.com/nation/2026/12/09/2575535/contract-killer-slain-maguindanao-shootout"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "L'ambassade de Nouvelle-Zélande condamne les actions des gardes-côtes chinois",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "L'ambassade de Nouvelle-Zélande à Manila a publié une déclaration exprimant sa préoccupation suite aux actions dangereuses, incluant l'utilisation de canons à eau, menées par un navire des gardes-côtes chinois contre un navire des gardes-côtes philippins le samedi 5 décembre.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/abscbnNEWS/photos/such-actions-threaten-safety-and-undermine-regional-stabilityread-the-new-zealan/1801845901990658/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Embuscade meurtrière à North Cotabato",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "North Cotabato",
+   "lat": null,
+   "lng": null,
+   "resume": "Une sage-femme a été tuée et deux autres personnes, dont un enfant, ont été blessées lors d'une embuscade armée dans la province de North Cotabato. La police locale est activement à la recherche des suspects en fuite.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Philippine News Agency",
+   "lien": "https://www.pna.gov.ph/article/police-hunt-suspects-in-midwifes-ambush-slay-wounding-2-others-in-n-cotabato",
+   "autres_liens": [
+    {
+     "media": "Philstar.com",
+     "lien": "https://www.philstar.com/nation/2026/12/08/2575507/midwife-killed-child-among-2-hurt-cotabato-ambush"
+    },
+    {
+     "media": "thechronicle.com.ph",
+     "lien": "https://thechronicle.com.ph/police-hunt-suspects-in-north-cotabato-ambush-that-killed-midwife-injured-two-others/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Affrontement au canon à eau dans le détroit de Luçon",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Détroit de Luçon, au large d'Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "Le navire des garde-côtes philippins BRP Teresa Magbanua a été pris pour cible par des tirs de canon à eau et des manœuvres agressives d'un cutter des garde-côtes chinois. L'incident s'est produit alors que le navire philippin tentait d'intercepter un navire de recherche scientifique chinois non autorisé dans la zone économique exclusive philippine, provoquant des réactions de condamnation de plusieurs ambassades étrangères.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "USNI News",
+   "lien": "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/sunstardavaonews/posts/such-actions-threaten-safety-and-undermine-regional-stabilitythe-new-zealand-emb/1655487326619476/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/photos/1821233033381679/"
+    },
+    {
+     "media": "USNI News",
+     "lien": "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/photos/1821232986715017/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Préoccupations de la Nouvelle-Zélande après l'utilisation de canons à eau par la Chine",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "La Nouvelle-Zélande a exprimé sa vive préoccupation suite à l'utilisation de canons à eau par les garde-côtes chinois contre un navire philippin en mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "DZRH News",
+   "lien": "https://www.dzrh.com.ph/post/new-zealand-raises-concern-over-china-coast-guards-water-cannon-use-vs-ph-vessel",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
    "statut": "à vérifier"
   }
  ]

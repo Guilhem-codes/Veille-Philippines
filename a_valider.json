@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-09",
+ "mise_a_jour": "2026-12-10",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -2328,6 +2328,91 @@
    "lien": "https://www.dzrh.com.ph/post/new-zealand-raises-concern-over-china-coast-guards-water-cannon-use-vs-ph-vessel",
    "autres_liens": [],
    "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2025-12-05",
+   "date_incertaine": false,
+   "titre": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": 18.2,
+   "lng": 120.5,
+   "resume": "Le garde-côtes chinois a utilisé des canons à eau le 5 décembre contre le navire BRP Teresa Magbanua des garde-côtes philippins. L'incident s'est produit alors que le navire philippin contestait des activités de recherche scientifique marine non autorisées de la Chine au large d'Ilocos Norte. Plusieurs ambassades et le Conseil national maritime (NMC) ont condamné cette action.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "BusinessWorld",
+   "lien": "https://bworldonline.com/the-nation/2026/12/09/799909/nmc-condemns-china-coast-guards-actions-in-philippine-waters-china-blasts-water-cannon-at-pcg-vessel-off-ilocos-norte/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/PTVph/posts/ptvnewstonight-nmc-condemns-dec-5-water-cannon-attack-by-china-coast-guard-again/1627487306165199/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zWk1zakRMN1BseWxTZE9wTXZiQzJjcGYxM1QxTzlsQ0xQX0d6d3BPajdQU2U1N3JfcmRrclFJdjYwMVlvcHBLWVlQZ0xZU2RXNkdWSTktN2NZQW9adE9nZHp5UDMyWXlI?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Condamnation des actions de la garde côtière chinoise",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Trois pays supplémentaires ont publiquement critiqué les actions dangereuses menées par la garde côtière chinoise à l'encontre d'un navire philippin.",
+   "incomplet": true,
+   "src": "B",
+   "info": "2",
+   "media": "The Manila Times",
+   "lien": "https://www.manilatimes.net/2026/12/08/news/three-more-countries-call-out-china-coast-guard-over-dangerous-actions-vs-ph-vessel/2485509",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Condamnation d'une attaque au canon à eau contre le BRP Teresa Magbanua",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Le NMC a condamné l'attaque au canon à eau perpétrée le 5 décembre par la garde côtière chinoise contre le navire philippin BRP Teresa Magbanua.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PTVph/videos/ptvnewstonight-nmc-condemns-dec-5-water-cannon-attack-by-china-coast-guard-again/1162226146170744/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Une sage-femme tuée et deux blessés dans une attaque armée dans le Cotabato du Nord",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato du Nord",
+   "lat": null,
+   "lng": null,
+   "resume": "Une sage-femme a été tuée et deux autres personnes ont été blessées lors d'une attaque par arme à feu dans la province de Cotabato du Nord.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2354326/midwife-slain-2-others-hurt-in-north-cotabato-gun-attack",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
   }
  ]

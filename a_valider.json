@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-10",
+ "mise_a_jour": "2026-12-11",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -2413,6 +2413,63 @@
    "lien": "https://newsinfo.inquirer.net/2354326/midwife-slain-2-others-hurt-in-north-cotabato-gun-attack",
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Un conseiller de village tué par balle dans la BARMM",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "BARMM",
+   "lat": null,
+   "lng": null,
+   "resume": "Un conseiller de village a été tué lors d'une attaque par arme à feu dans la région autonome de Bangsamoro (BARMM).",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2355130/barmm-village-councilman-slain-in-gun-attack",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Inauguration du marqueur militaire à Mavulis, Batanes",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Île Mavulis, Itbayat, Batanes",
+   "lat": 21.0667,
+   "lng": 121.9167,
+   "resume": "L'armée philippine a inauguré le « Mavulis Wall of Marker » au détachement naval de l'île Mavulis à Itbayat, dans le cadre des activités pré-anniversaires des forces armées. Cette initiative du Northern Luzon Command vise également à renforcer la présence militaire dans la frontière septentrionale du pays.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer News",
+   "lien": "https://newsinfo.inquirer.net/2356027/mavulis-wall-of-marker-unveiled-at-naval-detachment-in-batanes",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Condamnation des actions des garde-côtes chinois par le Conseil maritime national",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Au large d'Ilocos Norte",
+   "lat": null,
+   "lng": null,
+   "resume": "Le Conseil maritime national a réaffirmé sa volonté de protéger les droits souverains du pays dans sa zone économique exclusive et a condamné les actions dangereuses des garde-côtes chinois contre un navire philippin. Ce dernier documentait un navire de recherche chinois, le Tan Suo Er Hao, repéré menant des recherches scientifiques non autorisées à quelque 100 milles nautiques au nord-ouest d'Ilocos Norte le 5 décembre.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/pnagovph/posts/the-national-maritime-council-nmc-on-wednesday-underscored-its-stance-to-protect/1588598073316641/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
   }
  ]

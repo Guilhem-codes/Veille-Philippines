@@ -944,6 +944,38 @@
    "lat": 6.7167,
    "lng": 124.8167,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-060",
+   "ref": "PHCN-2026-060",
+   "title": "Inauguration du marqueur militaire à Mavulis, Batanes",
+   "date": "2026-12-10",
+   "cat": "militaire",
+   "impact": 1,
+   "src": "B",
+   "info": "2",
+   "place": "Île Mavulis, Itbayat, Batanes",
+   "desc": "L'armée philippine a inauguré le « Mavulis Wall of Marker » au détachement naval de l'île Mavulis à Itbayat, dans le cadre des activités pré-anniversaires des forces armées. Cette initiative du Northern Luzon Command vise également à renforcer la présence militaire dans la frontière septentrionale du pays.",
+   "source": "Inquirer News : https://newsinfo.inquirer.net/2356027/mavulis-wall-of-marker-unveiled-at-naval-detachment-in-batanes",
+   "lat": 21.0667,
+   "lng": 121.9167,
+   "ex": ""
+  },
+  {
+   "id": "phcn-2026-061",
+   "ref": "PHCN-2026-061",
+   "title": "Quatre blessés dans une attaque armée contre un détachement de l'armée à Maguindanao",
+   "date": "2026-12-11",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "B",
+   "info": "2",
+   "place": "Shariff Aguak, Maguindanao",
+   "desc": "Quatre personnes se trouvant à bord d'une ambulance ont été blessées, dont une grièvement, après avoir été prises dans une attaque armée visant un détachement de l'armée à Shariff Aguak. L'incident s'est produit vendredi soir selon les autorités policières locales.",
+   "source": "Inquirer News : https://newsinfo.inquirer.net/2356397/4-injured-as-gunmen-harass-army-base-in-maguindanao-del-sur",
+   "lat": 6.85,
+   "lng": 124.4167,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1570,6 +1602,22 @@
    "source": "philstar.com - RSS Nation",
    "title": "Tueur à gage tué et complice blessé à Maguindanao del Sur",
    "url": "https://www.philstar.com/nation/2026/12/09/2575535/contract-killer-slain-maguindanao-shootout"
+  },
+  {
+   "id": "n-inquirernews-20261210",
+   "date": "2026-12-10",
+   "note": "",
+   "source": "Inquirer News",
+   "title": "Inauguration du marqueur militaire à Mavulis, Batanes",
+   "url": "https://newsinfo.inquirer.net/2356027/mavulis-wall-of-marker-unveiled-at-naval-detachment-in-batanes"
+  },
+  {
+   "id": "n-inquirernews-20261211",
+   "date": "2026-12-11",
+   "note": "",
+   "source": "Inquirer News",
+   "title": "Quatre blessés dans une attaque armée contre un détachement de l'armée à Maguindanao",
+   "url": "https://newsinfo.inquirer.net/2356397/4-injured-as-gunmen-harass-army-base-in-maguindanao-del-sur"
   }
  ]
 }

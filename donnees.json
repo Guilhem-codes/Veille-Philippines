@@ -736,6 +736,22 @@
    "lat": 6.7214,
    "lng": 124.8094,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-047",
+   "ref": "PHCN-2026-047",
+   "title": "Deux hommes abattus dans une embuscade à Datu Anggal Midtimbang",
+   "date": "2026-11-26",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "C",
+   "info": "2",
+   "place": "Datu Anggal Midtimbang",
+   "desc": "Deux hommes ont été abattus par des assajanants à moto lors d'une embuscade armée à Datu Anggal Midtimbang.",
+   "source": "The Mindanao Sentinel : https://themindanaosentinel.com/2026/11/two-men-shot-dead-in-motorcycle-ambush-in-datu-anggal-midtimbang/",
+   "lat": 6.9167,
+   "lng": 124.3833,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1194,6 +1210,14 @@
    "source": "The Mindanao Sentinel",
    "title": "Un mort et un blessé dans une fusillade près d'un hôpital à Buluan",
    "url": "https://themindanaosentinel.com/2026/11/man-killed-woman-wounded-in-shooting-outside-buluan-district-hospital/"
+  },
+  {
+   "id": "n-themindanaos-20261126",
+   "date": "2026-11-26",
+   "note": "",
+   "source": "The Mindanao Sentinel",
+   "title": "Deux hommes abattus dans une embuscade à Datu Anggal Midtimbang",
+   "url": "https://themindanaosentinel.com/2026/11/two-men-shot-dead-in-motorcycle-ambush-in-datu-anggal-midtimbang/"
   }
  ]
 }

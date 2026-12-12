@@ -2,25 +2,6 @@
  "mise_a_jour": "2026-12-12",
  "propositions": [
   {
-   "date": "2026-11-20",
-   "date_incertaine": false,
-   "titre": "Déclaration de Marcos Jr. sur le Code de conduite en mer de Chine",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Philippines",
-   "lat": null,
-   "lng": null,
-   "resume": "Le président philippin Ferdinand Marcos Jr. a déclaré vendredi qu'il avait la conviction que la Chine souhaite également finaliser rapidement le Code de conduite en mer de Chine méridionale, à l'instar de l'ensemble des États membres de l'ASEAN.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/gmanews/photos/president-ferdinand-bongbong-marcos-jr-on-friday-said-that-he-felt-strongly-that/1792759859562330/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-22",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-23",
    "date_incertaine": false,
    "titre": "Fusillade dans une station-service dans la zone spéciale géographique de la BARMM",
@@ -57,25 +38,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-23",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-22",
-   "date_incertaine": false,
-   "titre": "Agriculteur tué par sa femme dans le Sultan Kudarat",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Sultan Kudarat",
-   "lat": null,
-   "lng": null,
-   "resume": "Un agriculteur de 69 ans a été tué par sa femme lors d'une fusillade consécutive à un différend familial dans la province de Sultan Kudarat.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "The Mindanao Sentinel",
-   "lien": "https://themindanaosentinel.com/2026/11/69-year-old-farmer-killed-in-shooting-by-wife-following-domestic-dispute-in-sultan-kudarat/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-23",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-24",
@@ -374,30 +336,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-23",
-   "date_incertaine": false,
-   "titre": "Deux soldats tués dans une embuscade à Maguindanao del Norte",
-   "cat": "terrestre",
-   "impact": 3,
-   "lieu": "Sultan Kudarat, Maguindanao del Norte",
-   "lat": 7.2333,
-   "lng": 124.2833,
-   "resume": "Deux soldats de l'armée philippine ont été tués dans une embuscade menée par des hommes armés non identifiés à Sultan Kudarat, dans la province de Maguindanao del Norte, lundi.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "philstar.com - RSS Nation",
-   "lien": "https://www.philstar.com/nation/2026/11/26/2572668/2-soldiers-slain-maguindanao-attack",
-   "autres_liens": [
-    {
-     "media": "Philstar.com",
-     "lien": "https://www.philstar.com/nation/2026/11/26/2572774/2-soldiers-killed-maguindanao-del-norte-ambush/amp/"
-    }
-   ],
-   "ajoute_le": "2026-11-26",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-25",
    "date_incertaine": true,
    "titre": "Un chauffeur de camion abattu à General Santos City",
@@ -434,25 +372,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-26",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-23",
-   "date_incertaine": false,
-   "titre": "Quatre suspects recherchés pour le meurtre d'un chef de la police à Kidapawan",
-   "cat": "terrestre",
-   "impact": 3,
-   "lieu": "Kidapawan, Cotabato",
-   "lat": 7.0097,
-   "lng": 125.0886,
-   "resume": "La police recherche quatre suspects impliqués dans le meurtre d'un chef de la police municipale commis lundi à Kidapawan, dans la province de Cotabato.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "philstar.com - RSS Nation",
-   "lien": "https://www.philstar.com/nation/2026/11/26/2572673/4-tagged-lanao-cop-chiefs-slay",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-26",
-   "statut": "valide"
   },
   {
    "date": "2026-11-25",

@@ -656,6 +656,38 @@
    "lat": 18.2,
    "lng": 120.5,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-042",
+   "ref": "PHCN-2026-042",
+   "title": "Deux soldats tués dans une embuscade à Maguindanao del Norte",
+   "date": "2026-11-23",
+   "cat": "terrestre",
+   "impact": 3,
+   "src": "B",
+   "info": "2",
+   "place": "Sultan Kudarat, Maguindanao del Norte",
+   "desc": "Deux soldats de l'armée philippine ont été tués dans une embuscade menée par des hommes armés non identifiés à Sultan Kudarat, dans la province de Maguindanao del Norte, lundi.",
+   "source": "philstar.com - RSS Nation : https://www.philstar.com/nation/2026/11/26/2572668/2-soldiers-slain-maguindanao-attack",
+   "lat": 7.2333,
+   "lng": 124.2833,
+   "ex": ""
+  },
+  {
+   "id": "phcn-2026-043",
+   "ref": "PHCN-2026-043",
+   "title": "Quatre suspects recherchés pour le meurtre d'un chef de la police à Kidapawan",
+   "date": "2026-11-23",
+   "cat": "terrestre",
+   "impact": 3,
+   "src": "B",
+   "info": "2",
+   "place": "Kidapawan, Cotabato",
+   "desc": "La police recherche quatre suspects impliqués dans le meurtre d'un chef de la police municipale commis lundi à Kidapawan, dans la province de Cotabato.",
+   "source": "philstar.com - RSS Nation : https://www.philstar.com/nation/2026/11/26/2572673/4-tagged-lanao-cop-chiefs-slay",
+   "lat": 7.0097,
+   "lng": 125.0886,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1066,6 +1098,30 @@
    "source": "Facebook",
    "title": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zWk1zakRMN1BseWxTZE9wTXZiQzJjcGYxM1QxTzlsQ0xQX0d6d3BPajdQU2U1N3JfcmRrclFJdjYwMVlvcHBLWVlQZ0xZU2RXNkdWSTktN2NZQW9adE9nZHp5UDMyWXlI?oc=5"
+  },
+  {
+   "id": "n-philstarcomr-20261123",
+   "date": "2026-11-23",
+   "note": "",
+   "source": "philstar.com - RSS Nation",
+   "title": "Deux soldats tués dans une embuscade à Maguindanao del Norte",
+   "url": "https://www.philstar.com/nation/2026/11/26/2572668/2-soldiers-slain-maguindanao-attack"
+  },
+  {
+   "id": "n-philstarcom-20261123",
+   "date": "2026-11-23",
+   "note": "",
+   "source": "Philstar.com",
+   "title": "Deux soldats tués dans une embuscade à Maguindanao del Norte",
+   "url": "https://www.philstar.com/nation/2026/11/26/2572774/2-soldiers-killed-maguindanao-del-norte-ambush/amp/"
+  },
+  {
+   "id": "n-philstarcomr-20261123",
+   "date": "2026-11-23",
+   "note": "",
+   "source": "philstar.com - RSS Nation",
+   "title": "Quatre suspects recherchés pour le meurtre d'un chef de la police à Kidapawan",
+   "url": "https://www.philstar.com/nation/2026/11/26/2572673/4-tagged-lanao-cop-chiefs-slay"
   }
  ]
 }

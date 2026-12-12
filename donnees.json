@@ -704,6 +704,38 @@
    "lat": 6.4714,
    "lng": 122.2536,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-045",
+   "ref": "PHCN-2026-045",
+   "title": "Un chauffeur de camion abattu à General Santos City",
+   "date": "2026-11-25",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "C",
+   "info": "2",
+   "place": "General Santos City",
+   "desc": "Un chauffeur de camion a été abattu en plein jour à General Santos City.",
+   "source": "The Mindanao Sentinel : https://themindanaosentinel.com/2026/11/truck-driver-shot-dead-in-broad-daylight-in-general-santos-city/",
+   "lat": 6.1164,
+   "lng": 125.1716,
+   "ex": ""
+  },
+  {
+   "id": "phcn-2026-046",
+   "ref": "PHCN-2026-046",
+   "title": "Un mort et un blessé dans une fusillade près d'un hôpital à Buluan",
+   "date": "2026-11-25",
+   "cat": "terrestre",
+   "impact": 3,
+   "src": "C",
+   "info": "2",
+   "place": "Buluan",
+   "desc": "Un homme a été tué et une femme a été blessée lors d'une fusillade survenue à l'extérieur de l'hôpital de district de Buluan.",
+   "source": "The Mindanao Sentinel : https://themindanaosentinel.com/2026/11/man-killed-woman-wounded-in-shooting-outside-buluan-district-hospital/",
+   "lat": 6.7214,
+   "lng": 124.8094,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1146,6 +1178,22 @@
    "source": "The Mindanao Sentinel",
    "title": "Agriculteur abattu à Sumisip, Basilan",
    "url": "https://themindanaosentinel.com/2026/11/farmer-shot-dead-while-tapping-rubber-trees-in-sumisip-basilan/"
+  },
+  {
+   "id": "n-themindanaos-20261125",
+   "date": "2026-11-25",
+   "note": "",
+   "source": "The Mindanao Sentinel",
+   "title": "Un chauffeur de camion abattu à General Santos City",
+   "url": "https://themindanaosentinel.com/2026/11/truck-driver-shot-dead-in-broad-daylight-in-general-santos-city/"
+  },
+  {
+   "id": "n-themindanaos-20261125",
+   "date": "2026-11-25",
+   "note": "",
+   "source": "The Mindanao Sentinel",
+   "title": "Un mort et un blessé dans une fusillade près d'un hôpital à Buluan",
+   "url": "https://themindanaosentinel.com/2026/11/man-killed-woman-wounded-in-shooting-outside-buluan-district-hospital/"
   }
  ]
 }

@@ -848,6 +848,38 @@
    "lat": 7.2136,
    "lng": 124.2442,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-054",
+   "ref": "PHCN-2026-054",
+   "title": "Le PCG intercepte un navire de recherche chinois au large d'Ilocos Norte",
+   "date": "2026-11-29",
+   "cat": "incident",
+   "impact": 2,
+   "src": "B",
+   "info": "2",
+   "place": "Ilocos Norte",
+   "desc": "Les garde-côtes philippins (PCG) ont déployé un aéronef et un navire pour contester et affronter un navire de recherche chinois effectuant une étude jugée illégale dans les eaux au large d'Ilocos Norte.",
+   "source": "Philstar.com : https://www.philstar.com/headlines/2026/11/29/2573491/pcg-deploys-aircraft-vessel-challenge-chinese-research-ship-ilocos-norte",
+   "lat": 18.1993,
+   "lng": 120.5905,
+   "ex": ""
+  },
+  {
+   "id": "phcn-2026-055",
+   "ref": "PHCN-2026-055",
+   "title": "Déploiement militaire chinois près de Bajo de Masinloc",
+   "date": "2026-12-01",
+   "cat": "incident",
+   "impact": 2,
+   "src": "C",
+   "info": "2",
+   "place": "Bajo de Masinloc",
+   "desc": "La Chine a déployé des forces militaires près de Bajo de Masinloc, poussant les Philippines à maintenir la vigilance face à ces agissements en mer de Chine méridionale.",
+   "source": "The Manila Times : https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemg2TFZiMldSLUR3U3RuMkVBSnJ3M041UmpZVndLSnFab3pFZmprbWVnWDB2MUhxWV9ZbEVsN3M5RmhvRUVJS240d2hWN2dKYkhITklYTjdJd2puN29zdzNvbmxibTh2WG00MGltVDhmVF95ZFRKREc0TFdxZnpQMnI2d2VUZUJINmxnZGNremNuSXYzdk9rTTVnREgydWFlV0dlX0tfSmd6QldUTko1TTd1V0lQaWZBMXZydnZTLXlPa3PSAcMBQVVfeXFMT3poNkxWYjJXUi1Ed1N0bjJFQUpydzNONVJqWVZ3S0pxWm96RWZqa21lZ1gwdjFIcVlfWWxFbDdzOUZob0VFSUtuNHdoVjdnSmJISE5JWE43SXdqbjdvc3czb25sYm04dlhtNDBpbVQ4ZlRfeWRUSkRHNExXcWZ6UDJyNndlVGVCSDZsZ2Rja3pjbkl2M3ZPa001Z0RIMnVhZVdHZV9LX0pnekJXVE5KNU03dVdJUGlmQTF2cnZ2Uy15T2tz?oc=5",
+   "lat": 15.675,
+   "lng": 117.75,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1386,6 +1418,46 @@
    "source": "Inquirer.net",
    "title": "Une infirmière grièvement blessée par balle à Cotabato",
    "url": "https://newsinfo.inquirer.net/2348899/female-nurse-seriously-wounded-in-cotabato-shooting-incident"
+  },
+  {
+   "id": "n-philstarcom-20261129",
+   "date": "2026-11-29",
+   "note": "",
+   "source": "Philstar.com",
+   "title": "Le PCG intercepte un navire de recherche chinois au large d'Ilocos Norte",
+   "url": "https://www.philstar.com/headlines/2026/11/29/2573491/pcg-deploys-aircraft-vessel-challenge-chinese-research-ship-ilocos-norte"
+  },
+  {
+   "id": "n-abscbn-20261129",
+   "date": "2026-11-29",
+   "note": "",
+   "source": "ABS-CBN",
+   "title": "Le PCG intercepte un navire de recherche chinois au large d'Ilocos Norte",
+   "url": "https://www.abs-cbn.com/news/nation/2026/11/29/pcg-challenges-chinese-research-vessel-spotted-off-ilocos-norte-waters-1656"
+  },
+  {
+   "id": "n-inquirernet-20261129",
+   "date": "2026-11-29",
+   "note": "",
+   "source": "Inquirer.net",
+   "title": "Le PCG intercepte un navire de recherche chinois au large d'Ilocos Norte",
+   "url": "https://www.inquirer.net/497177/pcg-confronts-chinese-research-ship-off-ilocos-norte/"
+  },
+  {
+   "id": "n-thejapantime-20261129",
+   "date": "2026-11-29",
+   "note": "",
+   "source": "The Japan Times",
+   "title": "Le PCG intercepte un navire de recherche chinois au large d'Ilocos Norte",
+   "url": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-chinese-illegal-survey/"
+  },
+  {
+   "id": "n-themanilatim-20261201",
+   "date": "2026-12-01",
+   "note": "",
+   "source": "The Manila Times",
+   "title": "Déploiement militaire chinois près de Bajo de Masinloc",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemg2TFZiMldSLUR3U3RuMkVBSnJ3M041UmpZVndLSnFab3pFZmprbWVnWDB2MUhxWV9ZbEVsN3M5RmhvRUVJS240d2hWN2dKYkhITklYTjdJd2puN29zdzNvbmxibTh2WG00MGltVDhmVF95ZFRKREc0TFdxZnpQMnI2d2VUZUJINmxnZGNremNuSXYzdk9rTTVnREgydWFlV0dlX0tfSmd6QldUTko1TTd1V0lQaWZBMXZydnZTLXlPa3PSAcMBQVVfeXFMT3poNkxWYjJXUi1Ed1N0bjJFQUpydzNONVJqWVZ3S0pxWm96RWZqa21lZ1gwdjFIcVlfWWxFbDdzOUZob0VFSUtuNHdoVjdnSmJISE5JWE43SXdqbjdvc3czb25sYm04dlhtNDBpbVQ4ZlRfeWRUSkRHNExXcWZ6UDJyNndlVGVCSDZsZ2Rja3pjbkl2M3ZPa001Z0RIMnVhZVdHZV9LX0pnekJXVE5KNU03dVdJUGlmQTF2cnZ2Uy15T2tz?oc=5"
   }
  ]
 }

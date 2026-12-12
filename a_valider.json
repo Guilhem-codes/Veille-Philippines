@@ -2,62 +2,6 @@
  "mise_a_jour": "2026-12-12",
  "propositions": [
   {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "Patrouilles militaires chinoises près du récif de Scarborough",
-   "cat": "militaire",
-   "impact": 1,
-   "lieu": "Récif de Scarborough",
-   "lat": 15.15,
-   "lng": 117.75,
-   "resume": "L'armée chinoise a mené des patrouilles à proximité du récif de Scarborough. Les gardes-côtes et l'armée chinoise ont effectué des patrouilles coordonnées dans la zone le même jour.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Bloomberg",
-   "lien": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
-   "autres_liens": [
-    {
-     "media": "联合早报",
-     "lien": "https://www.zaobao.com.sg/en/news/china/chinese-military-and-coast-guard-conduct-patrols-around-scarborough-shoal-same-day"
-    }
-   ],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "Le PCG intercepte un navire de recherche chinois au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Ilocos Norte",
-   "lat": 18.1993,
-   "lng": 120.5905,
-   "resume": "Les garde-côtes philippins (PCG) ont déployé un aéronef et un navire pour contester et affronter un navire de recherche chinois effectuant une étude jugée illégale dans les eaux au large d'Ilocos Norte.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Philstar.com",
-   "lien": "https://www.philstar.com/headlines/2026/11/29/2573491/pcg-deploys-aircraft-vessel-challenge-chinese-research-ship-ilocos-norte",
-   "autres_liens": [
-    {
-     "media": "ABS-CBN",
-     "lien": "https://www.abs-cbn.com/news/nation/2026/11/29/pcg-challenges-chinese-research-vessel-spotted-off-ilocos-norte-waters-1656"
-    },
-    {
-     "media": "Inquirer.net",
-     "lien": "https://www.inquirer.net/497177/pcg-confronts-chinese-research-ship-off-ilocos-norte/"
-    },
-    {
-     "media": "The Japan Times",
-     "lien": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-chinese-illegal-survey/"
-    }
-   ],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Navire de recherche chinois au large d'Ilocos Norte",
@@ -88,30 +32,6 @@
    ],
    "ajoute_le": "2026-12-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-30",
-   "date_incertaine": false,
-   "titre": "Manille dément les patrouilles chinoises près de Bajo de Masinloc",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Bajo de Masinloc",
-   "lat": 15.15,
-   "lng": 117.75,
-   "resume": "Les Forces armées des Philippines ont démenti lundi les affirmations de la Chine selon lesquelles son armée aurait mené des patrouilles de préparation au combat près de Bajo de Masinloc. La réclamation chinoise a été qualifiée de désinformation par les autorités philippines.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/pnagovph/photos/afp-denies-chinese-claim-of-combat-readiness-patrols-near-bajo-de-masinloc-manil/1577954194381029/",
-   "autres_liens": [
-    {
-     "media": "Daily Tribune",
-     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1hhS2p2S1dxMnp6TGYxV3pfcEM1dEdvVWtac2I5bUlNdGJPME12SkttM1ltSDM1dFE5VEJFYzBNb01UaDJwVzl6ZUdOcDgxYmVmcU1Vbm1HM1J5alQyT2ExUWIyc3hoLWZ1WWhQY1JDbHF1MWhLYW9vSXllZzJhMGxZenRqWDdMYXg1TEpkOXIzSldEakFJ?oc=5"
-    }
-   ],
-   "ajoute_le": "2026-12-01",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-02",
@@ -357,25 +277,6 @@
    ],
    "ajoute_le": "2026-12-04",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Déploiement militaire chinois près de Bajo de Masinloc",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Bajo de Masinloc",
-   "lat": 15.675,
-   "lng": 117.75,
-   "resume": "La Chine a déployé des forces militaires près de Bajo de Masinloc, poussant les Philippines à maintenir la vigilance face à ces agissements en mer de Chine méridionale.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "The Manila Times",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemg2TFZiMldSLUR3U3RuMkVBSnJ3M041UmpZVndLSnFab3pFZmprbWVnWDB2MUhxWV9ZbEVsN3M5RmhvRUVJS240d2hWN2dKYkhITklYTjdJd2puN29zdzNvbmxibTh2WG00MGltVDhmVF95ZFRKREc0TFdxZnpQMnI2d2VUZUJINmxnZGNremNuSXYzdk9rTTVnREgydWFlV0dlX0tfSmd6QldUTko1TTd1V0lQaWZBMXZydnZTLXlPa3PSAcMBQVVfeXFMT3poNkxWYjJXUi1Ed1N0bjJFQUpydzNONVJqWVZ3S0pxWm96RWZqa21lZ1gwdjFIcVlfWWxFbDdzOUZob0VFSUtuNHdoVjdnSmJISE5JWE43SXdqbjdvc3czb25sYm04dlhtNDBpbVQ4ZlRfeWRUSkRHNExXcWZ6UDJyNndlVGVCSDZsZ2Rja3pjbkl2M3ZPa001Z0RIMnVhZVdHZV9LX0pnekJXVE5KNU03dVdJUGlmQTF2cnZ2Uy15T2tz?oc=5",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "valide"
   },
   {
    "date": "2026-12-03",

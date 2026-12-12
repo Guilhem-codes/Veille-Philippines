@@ -58,49 +58,6 @@
    "statut": "valide"
   },
   {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "L'APL chinoise mène des patrouilles près du récif de Scarborough",
-   "cat": "militaire",
-   "impact": 2,
-   "lieu": "Récif de Scarborough",
-   "lat": 15.15,
-   "lng": 117.75,
-   "resume": "L'Armée populaire de libération (APL) chinoise a mené des patrouilles à proximité du récif de Scarborough. L'armée et les garde-côtes chinois ont également émis des avertissements d'expulsion à l'encontre des Philippines dans cette zone.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "ThePrint",
-   "lien": "https://theprint.in/world/chinas-pla-conducts-patrols-near-scarborough-shoal/3112425/?amp",
-   "autres_liens": [
-    {
-     "media": "재경일보",
-     "lien": "https://news.jkn.co.kr/editions/english/post/1132772"
-    }
-   ],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
-  },
-  {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "Une infirmière grièvement blessée par balle à Cotabato",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Cotabato",
-   "lat": 7.2136,
-   "lng": 124.2442,
-   "resume": "Une infirmière a été grièvement blessée lors d'une fusillade survenue dans la province de Cotabato. L'incident a nécessité son hospitalisation en urgence.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer.net",
-   "lien": "https://newsinfo.inquirer.net/2348899/female-nurse-seriously-wounded-in-cotabato-shooting-incident",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Navire de recherche chinois au large d'Ilocos Norte",

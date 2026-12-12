@@ -2492,62 +2492,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Attaque d'une base militaire à Maguindanao del Sur",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Maguindanao del Sur",
-   "lat": null,
-   "lng": null,
-   "resume": "Des hommes armés ont harcelé une base de l'armée dans la province de Maguindanao del Sur, blessant quatre personnes. La police et l'armée ont lancé une chasse à l'homme pour retrouver les assaillants.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer.net",
-   "lien": "https://newsinfo.inquirer.net/2356397/4-injured-as-gunmen-harass-army-base-in-maguindanao-del-sur",
-   "autres_liens": [
-    {
-     "media": "thechronicle.com.ph",
-     "lien": "https://thechronicle.com.ph/police-army-hunt-gunmen-after-military-base-attack-injures-four-in-maguindanao-del-sur/"
-    }
-   ],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Hommage de l'AFP aux troupes dans les îles Spratleys",
-   "cat": "militaire",
-   "impact": 1,
-   "lieu": "Île de Pag-asa",
-   "lat": 11.05,
-   "lng": 114.29,
-   "resume": "Les forces armées des Philippines (AFP) ont rendu hommage aux troupes stationnées sur l'île de Pag-asa et l'île de Kota pour leur service dans la protection du groupe d'îles de Kalayaan.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "GMA Network",
-   "lien": "https://www.gmanetwork.com/news/topstories/nation/1012398/afp-honors-troops-stationed-in-kalayaan-island-group/story/",
-   "autres_liens": [
-    {
-     "media": "Inquirer.net",
-     "lien": "https://www.inquirer.net/498777/afp-honors-troops-guarding-west-philippine-sea-outposts/"
-    },
-    {
-     "media": "Malaya Business Insight",
-     "lien": "https://malaya.com.ph/news/national-news/afp-chief-visits-troops-at-two-west-philippine-sea-islands/"
-    },
-    {
-     "media": "GMA News Online / News / Nation",
-     "lien": "https://www.gmanetwork.com/news/topstories/nation/1012398/afp-honors-troops-stationed-in-kalayaan-island-group/story/"
-    }
-   ],
-   "ajoute_le": "2026-12-12",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "Embuscade mortelle contre une sage-femme dans le Cotabato du Nord",

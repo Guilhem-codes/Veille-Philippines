@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-11",
+ "mise_a_jour": "2026-12-12",
  "propositions": [
   {
    "date": "2026-11-20",
@@ -2470,6 +2470,162 @@
    "lien": "https://www.facebook.com/pnagovph/posts/the-national-maritime-council-nmc-on-wednesday-underscored-its-stance-to-protect/1588598073316641/",
    "autres_liens": [],
    "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Condamnation d'une patrouille chinoise près de Scarborough",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "Un ministère des Affaires étrangères a condamné une patrouille chinoise menée à proximité du récif de Scarborough. L'article ne précise pas explicitement l'émetteur exact de la déclaration.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Rti 中央廣播電臺",
+   "lien": "https://www.rti.org.tw/en/news?uid=3&pid=229833",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Attaque d'une base militaire à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Des hommes armés ont harcelé une base de l'armée dans la province de Maguindanao del Sur, blessant quatre personnes. La police et l'armée ont lancé une chasse à l'homme pour retrouver les assaillants.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2356397/4-injured-as-gunmen-harass-army-base-in-maguindanao-del-sur",
+   "autres_liens": [
+    {
+     "media": "thechronicle.com.ph",
+     "lien": "https://thechronicle.com.ph/police-army-hunt-gunmen-after-military-base-attack-injures-four-in-maguindanao-del-sur/"
+    }
+   ],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Hommage de l'AFP aux troupes dans les îles Spratleys",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Île de Pag-asa",
+   "lat": 11.05,
+   "lng": 114.29,
+   "resume": "Les forces armées des Philippines (AFP) ont rendu hommage aux troupes stationnées sur l'île de Pag-asa et l'île de Kota pour leur service dans la protection du groupe d'îles de Kalayaan.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "GMA Network",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1012398/afp-honors-troops-stationed-in-kalayaan-island-group/story/",
+   "autres_liens": [
+    {
+     "media": "Inquirer.net",
+     "lien": "https://www.inquirer.net/498777/afp-honors-troops-guarding-west-philippine-sea-outposts/"
+    },
+    {
+     "media": "Malaya Business Insight",
+     "lien": "https://malaya.com.ph/news/national-news/afp-chief-visits-troops-at-two-west-philippine-sea-islands/"
+    },
+    {
+     "media": "GMA News Online / News / Nation",
+     "lien": "https://www.gmanetwork.com/news/topstories/nation/1012398/afp-honors-troops-stationed-in-kalayaan-island-group/story/"
+    }
+   ],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Embuscade mortelle contre une sage-femme dans le Cotabato du Nord",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato du Nord",
+   "lat": null,
+   "lng": null,
+   "resume": "Des suspects sont recherchés par la police après une embuscade s'étant soldée par la mort d'une sage-femme et ayant blessé deux autres personnes dans le Cotabato du Nord. L'attaque fait l'objet d'une enquête active des forces de l'ordre pour retrouver les auteurs.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "balita.com",
+   "lien": "https://balita.com/police-hunt-suspects-in-midwifes-ambush-slay-wounding-2-others-in-n-cotabato/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Cinq Philippins recrutés pour l'armée russe interceptés à Zamboanga City",
+   "cat": "terrestre",
+   "impact": 1,
+   "lieu": "Zamboanga City",
+   "lat": 6.9214,
+   "lng": 122.079,
+   "resume": "Cinq Philippins recrutés pour le service militaire russe ont été empêchés de partir à Zamboanga City lors d'opérations coordonnées. Trois prétendus facilitateurs ont également été arrêtés par les autorités dans le cadre de cette affaire de trafic.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Manila Bulletin",
+   "lien": "https://mb.com.ph/2026/12/09/5-pinoys-recruited-for-russian-military-service-stopped-from-leaving-in-zamboanga-city",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/pnagovph/posts/5-russia-bound-filipinos-rescued-in-zamboanga-city-3-facilitators-arrested-by-te/1588518703324578/"
+    }
+   ],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Quatre blessés dans une attaque armée contre un détachement de l'armée à Maguindanao",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Shariff Aguak, Maguindanao",
+   "lat": 6.85,
+   "lng": 124.4167,
+   "resume": "Quatre personnes se trouvant à bord d'une ambulance ont été blessées, dont une grièvement, après avoir été prises dans une attaque armée visant un détachement de l'armée à Shariff Aguak. L'incident s'est produit vendredi soir selon les autorités policières locales.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer News",
+   "lien": "https://newsinfo.inquirer.net/2356397/4-injured-as-gunmen-harass-army-base-in-maguindanao-del-sur",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": true,
+   "titre": "Hélicoptère chinois près d'un avion philippin",
+   "cat": "incident",
+   "impact": 3,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Un hélicoptère de la marine chinoise a volé à seulement trois mètres de distance d'un avion philippin en mer de Chine méridionale.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Bota Sot",
+   "lien": "https://www.botasot.info/en/cizme/2301188/helikopteri-i-marines-kineze-fluturon-vetem-tre-metra-larg-aeroplanit-filipinas/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-12",
    "statut": "à vérifier"
   }
  ]

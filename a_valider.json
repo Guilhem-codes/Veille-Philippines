@@ -2,49 +2,6 @@
  "mise_a_jour": "2026-12-12",
  "propositions": [
   {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Déploiement du BRP Teresa Magbanua face à des navires chinois au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Au large d'Ilocos Norte",
-   "lat": 18.1973,
-   "lng": 120.589,
-   "resume": "La Garde côtière des Philippines a déployé le patrouilleur BRP Teresa Magbanua pour faire face à deux navires chinois, dont un navire de recherche, opérant au large d'Ilocos Norte dans la zone économique exclusive philippine.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "GMA News Online / News / Nation",
-   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011638/pcg-deploys-brp-teresa-magbanua-as-ccg-vessel-joins-research-ship-off-ilocos-norte/story/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-04",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-04",
-   "date_incertaine": false,
-   "titre": "Navire de recherche chinois dans la ZEE philippine",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Zone économique exclusive philippine",
-   "lat": null,
-   "lng": null,
-   "resume": "Le navire de recherche chinois Tan Suo Er Hao demeure depuis huit jours à l'intérieur de la zone économique exclusive philippine, selon les informations rapportées.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/PTVph/videos/ptvnewstonight-chinese-research-vessel-tan-suo-er-hao-remains-inside-ph-eez-for-/1877460036623740/",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/PTVph/videos/ptvnewstonight-chinese-research-vessel-tan-suo-er-hao-remains-inside-ph-eez-for/1877460036623740/"
-    }
-   ],
-   "ajoute_le": "2026-12-05",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-05",
    "date_incertaine": false,
    "titre": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
@@ -555,42 +512,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-05",
-   "date_incertaine": false,
-   "titre": "Affrontement au canon à eau dans le détroit de Luçon",
-   "cat": "incident",
-   "impact": 3,
-   "lieu": "Détroit de Luçon, au large d'Ilocos Norte",
-   "lat": null,
-   "lng": null,
-   "resume": "Le navire des garde-côtes philippins BRP Teresa Magbanua a été pris pour cible par des tirs de canon à eau et des manœuvres agressives d'un cutter des garde-côtes chinois. L'incident s'est produit alors que le navire philippin tentait d'intercepter un navire de recherche scientifique chinois non autorisé dans la zone économique exclusive philippine, provoquant des réactions de condamnation de plusieurs ambassades étrangères.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "USNI News",
-   "lien": "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/sunstardavaonews/posts/such-actions-threaten-safety-and-undermine-regional-stabilitythe-new-zealand-emb/1655487326619476/"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/gmanews/photos/1821233033381679/"
-    },
-    {
-     "media": "USNI News",
-     "lien": "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/gmanews/photos/1821232986715017/"
-    }
-   ],
-   "ajoute_le": "2026-12-09",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-08",
    "date_incertaine": false,
    "titre": "Préoccupations de la Nouvelle-Zélande après l'utilisation de canons à eau par la Chine",
@@ -627,25 +548,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-05",
-   "date_incertaine": false,
-   "titre": "Condamnation d'une attaque au canon à eau contre le BRP Teresa Magbanua",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Mer de Chine méridionale",
-   "lat": null,
-   "lng": null,
-   "resume": "Le NMC a condamné l'attaque au canon à eau perpétrée le 5 décembre par la garde côtière chinoise contre le navire philippin BRP Teresa Magbanua.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/PTVph/videos/ptvnewstonight-nmc-condemns-dec-5-water-cannon-attack-by-china-coast-guard-again/1162226146170744/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-08",

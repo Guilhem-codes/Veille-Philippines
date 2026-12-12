@@ -2,65 +2,6 @@
  "mise_a_jour": "2026-12-12",
  "propositions": [
   {
-   "date": "2026-11-28",
-   "date_incertaine": false,
-   "titre": "Trois blessés dans une explosion et des tirs à Maguindanao del Norte",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Maguindanao del Norte",
-   "lat": null,
-   "lng": null,
-   "resume": "Trois personnes ont été blessées à la suite d'une tentative de règlement d'un conflit de clan (rido) à Maguindanao del Norte qui a dégénéré en explosion et en fusillade.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "PhilNews",
-   "lien": "https://philnews.ph/2026/11/28/3-hurt-after-rido-settlement-in-maguindanao-del-norte-ends-in-explosion-gunfire/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-28",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-11-28",
-   "date_incertaine": false,
-   "titre": "Navire de recherche chinois contesté au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Au large de Burgos, Ilocos Norte",
-   "lat": 18.5369,
-   "lng": 120.8492,
-   "resume": "La Garde côtière philippine a déployé un aéronef pour interpeller par radio le navire de recherche chinois Tan Suo Er Hao, opérant sans autorisation dans la zone économique exclusive philippine. Le navire a été localisé à environ 49 milles marins au nord-ouest de Burgos et n'a pas répondu aux injonctions.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "GMA News Online / News / Nation",
-   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011109/chinese-research-ship-spotted-anew-inside-ph-waters-off-ilocos-norte/story/",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/gmanews/videos/look-the-philippine-coast-guard-pcg-deployed-an-aircraft-on-nov-28-to-challenge/1687706426053209/"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/abscbnNEWS/videos/watch-the-philippine-coast-guard-pcg-deployed-an-aircraft-on-saturday-november-2/1017890201365596/"
-    },
-    {
-     "media": "UA.NEWS",
-     "lien": "https://ua.news/en/dovkolo-svitu/filippini-zaiavili-pro-nezakonni-doslidzhennia-kitaiskogo-sudna-channel-newsasia"
-    },
-    {
-     "media": "X",
-     "lien": "https://x.com/MarioNawfal/status/2126905880281075785/video/1"
-    },
-    {
-     "media": "CNA",
-     "lien": "https://www.channelnewsasia.com/east-asia/philippines-challenges-chinese-vessel-over-illegal-survey-northern-province-6590451"
-    }
-   ],
-   "ajoute_le": "2026-11-29",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-29",
    "date_incertaine": false,
    "titre": "Patrouilles militaires chinoises près du récif de Scarborough",
@@ -83,30 +24,6 @@
    ],
    "ajoute_le": "2026-11-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-28",
-   "date_incertaine": false,
-   "titre": "Les garde-côtes philippins interpellent un navire de recherche chinois au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Au large d'Ilocos Norte",
-   "lat": null,
-   "lng": null,
-   "resume": "Les garde-côtes philippins ont déployé un aéronef le 28 novembre 2026 pour interpeller le navire de recherche chinois Tan Su Er Bao, qui menait une étude marine jugée illégale au large de la province d'Ilocos Norte.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/rapplerdotcom/videos/ph-coast-guard-challenges-chinese-ship-conducting-illegal-marine-survey-off-iloc/1713798753697564/",
-   "autres_liens": [
-    {
-     "media": "AsiaOne.com",
-     "lien": "https://www.asiaone.com/asia/philippines-challenges-chinese-vessel-over-illegal-survey-northern-province"
-    }
-   ],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-29",
@@ -184,30 +101,6 @@
    "statut": "valide"
   },
   {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "Patrouilles aériennes chinoises au récif de Scarborough",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Récif de Scarborough",
-   "lat": 15.15,
-   "lng": 117.75,
-   "resume": "Le commandement du théâtre sud de l'Armée populaire de libération chinoise a publié son bilan mensuel détaillant des missions de chasseurs et de bombardiers ainsi que des interceptions menées au large du récif de Scarborough. Cette présence militaire persistante vise les forces et aéronefs philippins dans la zone disputée.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "USNI News",
-   "lien": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
-   "autres_liens": [
-    {
-     "media": "USNI News",
-     "lien": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
-    }
-   ],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-01",
    "date_incertaine": false,
    "titre": "Navire de recherche chinois au large d'Ilocos Norte",
@@ -262,25 +155,6 @@
    ],
    "ajoute_le": "2026-12-01",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-29",
-   "date_incertaine": false,
-   "titre": "Affrontements entre factions musulmanes à Maguindanao del Norte",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Sultan Kudarat, Maguindanao del Norte",
-   "lat": 7.2333,
-   "lng": 124.2833,
-   "resume": "Deux groupes musulmans opposés se sont affrontés dimanche, entraînant le déplacement de centaines de familles défavorisées dans la ville de Sultan Kudarat, dans la province de Maguindanao del Norte.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "philstar.com - RSS Nation",
-   "lien": "https://www.philstar.com/nation/2026/12/01/2573721/villagers-displaced-muslim-factions-clash",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-01",
-   "statut": "valide"
   },
   {
    "date": "2026-12-02",
@@ -360,25 +234,6 @@
    ],
    "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-29",
-   "date_incertaine": true,
-   "titre": "Contestation d'un navire de recherche chinois par les Philippines",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Philippines",
-   "lat": null,
-   "lng": null,
-   "resume": "Les Philippines ont contesté la présence d'un navire de recherche chinois effectuant des relevés non autorisés dans leurs eaux territoriales.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "BusinessToday Malaysia",
-   "lien": "https://www.businesstoday.com.my/2026/11/29/philippines-challenges-chinese-vessel-over-unauthorised-survey-in-its-waters/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-01",

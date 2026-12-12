@@ -784,6 +784,38 @@
    "lat": 18.2,
    "lng": 120.6,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-050",
+   "ref": "PHCN-2026-050",
+   "title": "Patrouilles aériennes chinoises au récif de Scarborough",
+   "date": "2026-11-29",
+   "cat": "incident",
+   "impact": 2,
+   "src": "A",
+   "info": "2",
+   "place": "Récif de Scarborough",
+   "desc": "Le commandement du théâtre sud de l'Armée populaire de libération chinoise a publié son bilan mensuel détaillant des missions de chasseurs et de bombardiers ainsi que des interceptions menées au large du récif de Scarborough. Cette présence militaire persistante vise les forces et aéronefs philippins dans la zone disputée.",
+   "source": "USNI News : https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
+   "lat": 15.15,
+   "lng": 117.75,
+   "ex": ""
+  },
+  {
+   "id": "phcn-2026-051",
+   "ref": "PHCN-2026-051",
+   "title": "Affrontements entre factions musulmanes à Maguindanao del Norte",
+   "date": "2026-11-29",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "B",
+   "info": "2",
+   "place": "Sultan Kudarat, Maguindanao del Norte",
+   "desc": "Deux groupes musulmans opposés se sont affrontés dimanche, entraînant le déplacement de centaines de familles défavorisées dans la ville de Sultan Kudarat, dans la province de Maguindanao del Norte.",
+   "source": "philstar.com - RSS Nation : https://www.philstar.com/nation/2026/12/01/2573721/villagers-displaced-muslim-factions-clash",
+   "lat": 7.2333,
+   "lng": 124.2833,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1282,6 +1314,22 @@
    "source": "Facebook",
    "title": "Défi des garde-côtes philippins contre un navire de recherche chinois au large d'Ilocos Norte",
    "url": "https://www.facebook.com/abscbnNEWS/posts/watch-the-philippine-coast-guard-pcg-deployed-an-aircraft-on-saturday-november-2/1786964763478772/"
+  },
+  {
+   "id": "n-usninews-20261129",
+   "date": "2026-11-29",
+   "note": "",
+   "source": "USNI News",
+   "title": "Patrouilles aériennes chinoises au récif de Scarborough",
+   "url": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
+  },
+  {
+   "id": "n-philstarcomr-20261129",
+   "date": "2026-11-29",
+   "note": "",
+   "source": "philstar.com - RSS Nation",
+   "title": "Affrontements entre factions musulmanes à Maguindanao del Norte",
+   "url": "https://www.philstar.com/nation/2026/12/01/2573721/villagers-displaced-muslim-factions-clash"
   }
  ]
 }

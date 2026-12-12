@@ -145,73 +145,6 @@
    "statut": "rejete"
   },
   {
-   "date": "2026-11-24",
-   "date_incertaine": false,
-   "titre": "Forte hausse des navires chinois en mer de Chine méridionale après le sommet de l'ASEAN",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Mer des Philippines occidentale",
-   "lat": null,
-   "lng": null,
-   "resume": "L'armée philippine a détecté une augmentation marquée du nombre de navires chinois dans la zone contestée de la mer des Philippines occidentale, le total atteignant 48 bâtiments à la suite du sommet de l'ASEAN.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Daily Tribune",
-   "lien": "https://tribune.net.ph/2026/11/24/chinese-vessels-in-wps-surge-to-48-after-asean-summit",
-   "autres_liens": [
-    {
-     "media": "Manila Bulletin",
-     "lien": "https://mb.com.ph/2026/11/24/balik-sa-dating-gawi-afp-detects-sharp-rise-in-chinese-ships-in-west-ph-sea-after-asean-summit"
-    }
-   ],
-   "ajoute_le": "2026-11-25",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-11-24",
-   "date_incertaine": false,
-   "titre": "Manœuvres dangereuses d'un navire chinois contre les garde-côtes philippins",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Mer de Chine méridionale",
-   "lat": null,
-   "lng": null,
-   "resume": "Un navire chinois a mené des manœuvres dangereuses à l'encontre d'un navire des garde-côtes philippins et d'une embarcation pneumatique. Cet incident en mer survient dans un contexte de tensions persistantes entre Manille et Pékin.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "ABS-CBN",
-   "lien": "https://www.abs-cbn.com/news/nation/2026/11/24/chinese-vessel-dangerous-maneuvers-brp-cabra-coast-guard-1704",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-25",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-11-24",
-   "date_incertaine": false,
-   "titre": "Deux soldats tués dans une embuscade à Maguindanao del Norte",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Sultan Kudarat, Maguindanao del Norte",
-   "lat": 7.2333,
-   "lng": 124.2833,
-   "resume": "Deux soldats circulant à moto ont été tués dans une embuscade le mardi 24 novembre à Sultan Kudarat, dans la province de Maguindanao del Norte. Cette attaque survient à peine deux mois après la mort de deux autres militaires lors d'une attaque similaire dans la même municipalité.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "philstar.com - RSS Nation",
-   "lien": "https://www.philstar.com/nation/2026/11/26/2572774/2-soldiers-killed-maguindanao-del-norte-ambush",
-   "autres_liens": [
-    {
-     "media": "Philstar.com",
-     "lien": "https://www.philstar.com/nation/2026/11/26/2572774/2-soldiers-killed-maguindanao-del-norte-ambush"
-    }
-   ],
-   "ajoute_le": "2026-11-26",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-25",
    "date_incertaine": false,
    "titre": "L'armée philippine confirme la présence d'un avion chinois en mer de Chine méridionale",
@@ -348,25 +281,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-26",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-24",
-   "date_incertaine": false,
-   "titre": "Le chef de la défense philippine commente la position de Donald Trump",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Philippines",
-   "lat": null,
-   "lng": null,
-   "resume": "Le chef de la défense philippine a exprimé son respect face à la position indifférente du président américain Donald Trump concernant les incidents survenus en mer de Chine occidentale.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/PTVph/videos/ptvnewstonight-defense-chief-expresses-respect-to-us-president-trumps-unconcerne/1664994678975271/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-26",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-26",

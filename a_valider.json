@@ -2307,34 +2307,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2025-12-05",
-   "date_incertaine": false,
-   "titre": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 3,
-   "lieu": "Au large d'Ilocos Norte",
-   "lat": 18.2,
-   "lng": 120.5,
-   "resume": "Le garde-côtes chinois a utilisé des canons à eau le 5 décembre contre le navire BRP Teresa Magbanua des garde-côtes philippins. L'incident s'est produit alors que le navire philippin contestait des activités de recherche scientifique marine non autorisées de la Chine au large d'Ilocos Norte. Plusieurs ambassades et le Conseil national maritime (NMC) ont condamné cette action.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "BusinessWorld",
-   "lien": "https://bworldonline.com/the-nation/2026/12/09/799909/nmc-condemns-china-coast-guards-actions-in-philippine-waters-china-blasts-water-cannon-at-pcg-vessel-off-ilocos-norte/",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/PTVph/posts/ptvnewstonight-nmc-condemns-dec-5-water-cannon-attack-by-china-coast-guard-again/1627487306165199/"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zWk1zakRMN1BseWxTZE9wTXZiQzJjcGYxM1QxTzlsQ0xQX0d6d3BPajdQU2U1N3JfcmRrclFJdjYwMVlvcHBLWVlQZ0xZU2RXNkdWSTktN2NZQW9adE9nZHp5UDMyWXlI?oc=5"
-    }
-   ],
-   "ajoute_le": "2026-12-10",
-   "statut": "valide"
-  },
-  {
    "date": "2026-12-08",
    "date_incertaine": false,
    "titre": "Condamnation des actions de la garde côtière chinoise",

@@ -640,6 +640,22 @@
    "lat": 7.0097,
    "lng": 125.0886,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-041",
+   "ref": "PHCN-2026-041",
+   "title": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
+   "date": "2025-12-05",
+   "cat": "incident",
+   "impact": 3,
+   "src": "C",
+   "info": "2",
+   "place": "Au large d'Ilocos Norte",
+   "desc": "Le garde-côtes chinois a utilisé des canons à eau le 5 décembre contre le navire BRP Teresa Magbanua des garde-côtes philippins. L'incident s'est produit alors que le navire philippin contestait des activités de recherche scientifique marine non autorisées de la Chine au large d'Ilocos Norte. Plusieurs ambassades et le Conseil national maritime (NMC) ont condamné cette action.",
+   "source": "BusinessWorld : https://bworldonline.com/the-nation/2026/12/09/799909/nmc-condemns-china-coast-guards-actions-in-philippine-waters-china-blasts-water-cannon-at-pcg-vessel-off-ilocos-norte/",
+   "lat": 18.2,
+   "lng": 120.5,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1026,6 +1042,30 @@
    "source": "philstar.com - RSS Nation",
    "title": "Chef de la police municipale abattu à Cotabato",
    "url": "https://www.philstar.com/nation/2026/11/25/2572365/town-cop-chief-shot-dead-cotabato"
+  },
+  {
+   "id": "n-businessworl-20251205",
+   "date": "2025-12-05",
+   "note": "",
+   "source": "BusinessWorld",
+   "title": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
+   "url": "https://bworldonline.com/the-nation/2026/12/09/799909/nmc-condemns-china-coast-guards-actions-in-philippine-waters-china-blasts-water-cannon-at-pcg-vessel-off-ilocos-norte/"
+  },
+  {
+   "id": "n-facebook-20251205",
+   "date": "2025-12-05",
+   "note": "",
+   "source": "Facebook",
+   "title": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
+   "url": "https://www.facebook.com/PTVph/posts/ptvnewstonight-nmc-condemns-dec-5-water-cannon-attack-by-china-coast-guard-again/1627487306165199/"
+  },
+  {
+   "id": "n-facebook-20251205",
+   "date": "2025-12-05",
+   "note": "",
+   "source": "Facebook",
+   "title": "Canon à eau du garde-côtes chinois contre un navire philippin au large d'Ilocos Norte",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zWk1zakRMN1BseWxTZE9wTXZiQzJjcGYxM1QxTzlsQ0xQX0d6d3BPajdQU2U1N3JfcmRrclFJdjYwMVlvcHBLWVlQZ0xZU2RXNkdWSTktN2NZQW9adE9nZHp5UDMyWXlI?oc=5"
   }
  ]
 }

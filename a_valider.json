@@ -78,25 +78,6 @@
    "statut": "rejete"
   },
   {
-   "date": "2026-11-20",
-   "date_incertaine": false,
-   "titre": "Discussion Marcos Jr. et Wang Yi sur les tensions en mer de Chine",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Manille",
-   "lat": null,
-   "lng": null,
-   "resume": "Le président philippin Ferdinand Marcos Jr. s'est déclaré optimiste quant aux efforts visant à apaiser les tensions dans la mer de Chine occidentale, à l'issue de discussions avec le ministre chinois des Affaires étrangères Wang Yi en marge du dîner de gala de l'APEC.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/gmanews/posts/watch-president-ferdinand-bongbong-marcos-jr-said-he-is-optimistic-about-efforts/1792697279568588/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-23",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-24",
    "date_incertaine": false,
    "titre": "Hausse des navires chinois en mer des Philippines occidentales",
@@ -281,25 +262,6 @@
    ],
    "ajoute_le": "2026-11-25",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-10",
-   "date_incertaine": false,
-   "titre": "Un maire adjoint impliqué dans le meurtre d'un juge à Basilan",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Zamboanga City",
-   "lat": 6.9214,
-   "lng": 122.079,
-   "resume": "La police a désigné un maire adjoint comme suspect dans l'embuscade mortelle du juge de Basilan Joseph Wee Sit, commise deux semaines plus tôt à Zamboanga City.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "philstar.com - RSS Nation",
-   "lien": "https://www.philstar.com/nation/2026/11/25/2572366/vice-mayor-tagged-basilan-judges-slay",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-25",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-24",
@@ -1806,38 +1768,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2025-12-05",
-   "date_incertaine": false,
-   "titre": "Retrait de navires de recherche chinois après un incident au canon à eau",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Au large d'Ilocos Norte",
-   "lat": 18.2045,
-   "lng": 120.5717,
-   "resume": "Trois navires de recherche chinois surveillés dans la zone économique exclusive philippine au large d'Ilocos Norte ont quitté les lieux après un incident de canon à eau survenu le 5 décembre impliquant les garde-côtes chinois contre un cutter philippin. Le porte-parole des garde-côtes philippins a indiqué que l'exposition de ces recherches illégales avait conduit au retrait des navires.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "GMA News Online / News / Nation",
-   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011885/chinese-research-ships-retreat-after-dec-5-water-cannon-incident-pcg/story/",
-   "autres_liens": [
-    {
-     "media": "The Maritime Executive",
-     "lien": "https://maritime-executive.com/article/china-coast-guard-water-cannons-a-philippine-cutter-off-luzon"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/gmanews/photos/three-chinese-research-and-test-vessels-are-being-monitored-by-the-philippine-co/1818924856945830/"
-    },
-    {
-     "media": "Manila Bulletin",
-     "lien": "https://mb.com.ph/2026/12/07/napaalis-na-sa-wakas-tarriela-says-exposure-of-illegal-chinese-research-in-philippine-eez-led-to-vessels-withdrawal"
-    }
-   ],
-   "ajoute_le": "2026-12-07",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "Protestation diplomatique des Philippines contre la Chine",
@@ -2034,30 +1964,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-07",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2025-12-05",
-   "date_incertaine": false,
-   "titre": "Utilisation d'un canon à eau par un navire des gardes-côtes chinois contre un navire philippin au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Ilocos Norte",
-   "lat": 18.2001,
-   "lng": 120.894,
-   "resume": "Un navire des gardes-côtes chinois (CCG-4304) a utilisé son canon à eau à deux reprises contre le navire des gardes-côtes philippins BRP Teresa Magbanua dans les eaux au large d'Ilocos Norte. L'Union européenne aux Philippines a publié une déclaration à la suite de cet incident maritime.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/gmanews/posts/look-the-european-union-in-the-philippines-issued-a-statement-following-the-late/1818308720340777/",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/gmanews/posts/pcg-spokesperson-for-the-west-philippine-sea-rear-admiral-jay-tarriela-shared-vi/1817528247085491/"
-    }
-   ],
-   "ajoute_le": "2026-12-07",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-08",

@@ -896,6 +896,22 @@
    "lat": 18.2006,
    "lng": 120.5937,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-057",
+   "ref": "PHCN-2026-057",
+   "title": "Navires chinois au large d'Ilocos Norte",
+   "date": "2026-12-04",
+   "cat": "incident",
+   "impact": 1,
+   "src": "C",
+   "info": "2",
+   "place": "Au large d'Ilocos Norte",
+   "desc": "La garde côtière philippine a surveillé un troisième navire chinois rejoignant un navire de recherche et son escorte des garde-côtes chinois à l'intérieur de la ZEE philippine, au large de la province d'Ilocos Norte.",
+   "source": "thechronicle.com.ph : https://thechronicle.com.ph/pcg-monitors-another-vessel-joining-research-ship-china-coast-guard-off-ilocos-norte/",
+   "lat": 18.2005,
+   "lng": 120.5937,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1490,6 +1506,22 @@
    "source": "ABS-CBN",
    "title": "Déploiement du BRP Teresa Magbanua au large d'Ilocos Norte",
    "url": "https://www.abs-cbn.com/news/nation/2026/12/3/pcg-deploys-flagship-to-challenge-chinese-vessels-conducting-illegal-research-in-ph-eez-2336"
+  },
+  {
+   "id": "n-thechronicle-20261204",
+   "date": "2026-12-04",
+   "note": "",
+   "source": "thechronicle.com.ph",
+   "title": "Navires chinois au large d'Ilocos Norte",
+   "url": "https://thechronicle.com.ph/pcg-monitors-another-vessel-joining-research-ship-china-coast-guard-off-ilocos-norte/"
+  },
+  {
+   "id": "n-facebook-20261204",
+   "date": "2026-12-04",
+   "note": "",
+   "source": "Facebook",
+   "title": "Navires chinois au large d'Ilocos Norte",
+   "url": "https://www.facebook.com/gmanews/photos/a-third-chinese-vessel-has-joined-a-chinese-research-ship-and-its-china-coast-gu/1814288320742817/"
   }
  ]
 }

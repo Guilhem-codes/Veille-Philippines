@@ -197,30 +197,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2025-11-23",
-   "date_incertaine": false,
-   "titre": "Hausse des navires chinois en mer de Chine occidentale",
-   "cat": "incident",
-   "impact": 2,
-   "lieu": "Mer de Chine occidentale",
-   "lat": null,
-   "lng": null,
-   "resume": "Les Forces armées des Philippines ont recensé 48 navires de la garde côtière chinoise et de la marine de l'Armée populaire de libération dans quatre caractéristiques clés de la mer de Chine occidentale entre le 17 et le 23 novembre. Ce nombre représente plus du double des 19 navires précédemment observés, selon un suivi militaire.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/abscbnNEWS/photos/kumbaga-pinapakita-nilang-mabait-sila-the-armed-forces-of-the-philippines-monito/1780743967434185/",
-   "autres_liens": [
-    {
-     "media": "ABS-CBN",
-     "lien": "https://www.abs-cbn.com/news/nation/2026/11/25/chinese-coast-guard-navy-vessels-in-west-ph-sea-surge-to-48-after-asean-summit-afp-1258"
-    }
-   ],
-   "ajoute_le": "2026-11-25",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-24",
    "date_incertaine": false,
    "titre": "Exercices militaires philippins pour sécuriser le détroit de Luçon",

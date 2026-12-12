@@ -64,25 +64,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-23",
-   "date_incertaine": false,
-   "titre": "Agriculteur abattu à Sumisip, Basilan",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Sumisip, Basilan",
-   "lat": 6.4714,
-   "lng": 122.2536,
-   "resume": "Un agriculteur a été abattu par balle alors qu'il taillait des arbres à caoutchouc dans la municipalité de Sumisip, sur l'île de Basilan.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "The Mindanao Sentinel",
-   "lien": "https://themindanaosentinel.com/2026/11/farmer-shot-dead-while-tapping-rubber-trees-in-sumisip-basilan/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-24",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-24",
    "date_incertaine": false,
    "titre": "Quatre suspects arrêtés après une fusillade à Sulu",
@@ -119,25 +100,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-24",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-23",
-   "date_incertaine": false,
-   "titre": "Prêt de défense de 2 milliards de dollars des États-Unis pour les Philippines",
-   "cat": "militaire",
-   "impact": 1,
-   "lieu": "Détroit de Luçon",
-   "lat": null,
-   "lng": null,
-   "resume": "Les États-Unis ont engagé un prêt de défense de 2 milliards de dollars destiné à l'armée philippine et au développement de la sécurité dans le détoit de Luçon.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "USNI News",
-   "lien": "https://news.usni.org/2026/11/23/u-s-commits-2b-defense-loan-for-philippine-military-luzon-strait-development",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-24",
-   "statut": "rejete"
   },
   {
    "date": "2026-11-24",

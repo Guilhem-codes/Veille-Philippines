@@ -688,6 +688,22 @@
    "lat": 7.0097,
    "lng": 125.0886,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-044",
+   "ref": "PHCN-2026-044",
+   "title": "Agriculteur abattu à Sumisip, Basilan",
+   "date": "2026-11-23",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "C",
+   "info": "2",
+   "place": "Sumisip, Basilan",
+   "desc": "Un agriculteur a été abattu par balle alors qu'il taillait des arbres à caoutchouc dans la municipalité de Sumisip, sur l'île de Basilan.",
+   "source": "The Mindanao Sentinel : https://themindanaosentinel.com/2026/11/farmer-shot-dead-while-tapping-rubber-trees-in-sumisip-basilan/",
+   "lat": 6.4714,
+   "lng": 122.2536,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1122,6 +1138,14 @@
    "source": "philstar.com - RSS Nation",
    "title": "Quatre suspects recherchés pour le meurtre d'un chef de la police à Kidapawan",
    "url": "https://www.philstar.com/nation/2026/11/26/2572673/4-tagged-lanao-cop-chiefs-slay"
+  },
+  {
+   "id": "n-themindanaos-20261123",
+   "date": "2026-11-23",
+   "note": "",
+   "source": "The Mindanao Sentinel",
+   "title": "Agriculteur abattu à Sumisip, Basilan",
+   "url": "https://themindanaosentinel.com/2026/11/farmer-shot-dead-while-tapping-rubber-trees-in-sumisip-basilan/"
   }
  ]
 }

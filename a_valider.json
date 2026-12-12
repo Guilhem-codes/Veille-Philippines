@@ -202,30 +202,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-23",
-   "date_incertaine": false,
-   "titre": "Hausse des navires chinois en mer de Chine occidentale",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Mer de Chine occidentale",
-   "lat": null,
-   "lng": null,
-   "resume": "Les forces armées philippines (AFP) ont détecté une forte augmentation du nombre de navires de la garde côtière chinoise et de la marine de l'Armée populaire de libération dans quatre caractéristiques clés de la mer de Chine occidentale, avec 48 navires recensés entre le 17 et le 23 novembre.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "Manila Bulletin",
-   "lien": "https://mb.com.ph/article/10945977/philippines/national/balik-sa-dating-gawi-afp-detects-sharp-rise-in-chinese-ships-in-west-ph-sea-after-asean-summit",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/abscbnNEWS/posts/kumbaga-pinapakita-nilang-mabait-sila-the-armed-forces-of-the-philippines-monito/1780744157434166/"
-    }
-   ],
-   "ajoute_le": "2026-11-25",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-24",
    "date_incertaine": false,
    "titre": "Deux soldats blessés dans une embuscade à Maguindanao del Norte",

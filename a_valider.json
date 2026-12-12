@@ -2,38 +2,6 @@
  "mise_a_jour": "2026-12-12",
  "propositions": [
   {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Navire de recherche chinois au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Burgos, Ilocos Norte",
-   "lat": 18.5333,
-   "lng": 120.85,
-   "resume": "La marine philippine a indiqué qu'un navire de recherche chinois repéré le 27 novembre naviguait toujours au nord-ouest de Burgos, dans la province d'Ilocos Norte. La Garde côtière philippine a envoyé un patrouilleur pour le défier, bien que des mers agitées aient initialement entravé cette intervention.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "GMA News Online / News / Nation",
-   "lien": "https://www.gmanetwork.com/news/topstories/nation/1011299/chinese-research-vessel-still-near-ilocos-norte-ph-navy/story/",
-   "autres_liens": [
-    {
-     "media": "Inquirer.net",
-     "lien": "https://www.inquirer.net/497337/rough-seas-prevent-pcg-from-confronting-chinese-research-ship/"
-    },
-    {
-     "media": "GMA Network",
-     "lien": "https://www.gmanetwork.com/news/topstories/nation/1011203/pcg-sends-patrol-vessel-to-challenge-chinese-research-ship-off-ilocos-norte/story/"
-    },
-    {
-     "media": "The Defense Post",
-     "lien": "https://thedefensepost.com/2026/11/30/philippines-challenges-chinese-ship/"
-    }
-   ],
-   "ajoute_le": "2026-12-01",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-02",
    "date_incertaine": false,
    "titre": "Tir d'arme à feu dans une école à Maguindanao",
@@ -58,25 +26,6 @@
      "lien": "https://news.abs-cbn.com/news/regions/2026/12/2/student-arrested-for-firing-gun-in-maguindanao-del-sur-school-1042"
     }
    ],
-   "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Les Philippines rejettent les patrouilles de combat chinoises au récif de Scarborough",
-   "cat": "diplo",
-   "impact": 2,
-   "lieu": "Récif de Scarborough",
-   "lat": 15.15,
-   "lng": 117.75,
-   "resume": "Les Philippines ont officiellement rejeté les affirmations de la Chine concernant la réalisation de patrouilles de combat au niveau du récif de Scarborough en mer de Chine méridionale.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "The Defense Post",
-   "lien": "https://thedefensepost.com/2026/12/01/philippines-china-claim-combat-patrols/",
-   "autres_liens": [],
    "ajoute_le": "2026-12-02",
    "statut": "rejete"
   },
@@ -110,34 +59,6 @@
     }
    ],
    "ajoute_le": "2026-12-02",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-01",
-   "date_incertaine": false,
-   "titre": "Tir par un lycéen à Datu Piang",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Datu Piang, Maguindanao del Sur",
-   "lat": 6.9739,
-   "lng": 124.4894,
-   "resume": "Un élève de 11e année a été arrêté après avoir prétendument tiré avec une arme à feu dans une école de Datu Piang, dans le Maguindanao del Sur. L'incident n'a pas fait de victimes mentionnées, mais a entraîné une intervention de la police et des mesures de prévention contre le harcèlement.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "philstar.com - RSS Nation",
-   "lien": "https://www.philstar.com/nation/2026/12/03/2574223/shs-student-nabbed-firing-gun-school",
-   "autres_liens": [
-    {
-     "media": "Inquirer.net",
-     "lien": "https://newsinfo.inquirer.net/2351163/pnp-pushes-anti-bullying-drive-after-maguindanao-school-shooting"
-    },
-    {
-     "media": "ABS-CBN",
-     "lien": "https://www.abs-cbn.com/news/regions/2026/12/2/student-arrested-for-firing-gun-in-maguindanao-del-sur-school-1042"
-    }
-   ],
-   "ajoute_le": "2026-12-03",
    "statut": "rejete"
   },
   {

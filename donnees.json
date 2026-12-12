@@ -880,6 +880,22 @@
    "lat": 15.675,
    "lng": 117.75,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-056",
+   "ref": "PHCN-2026-056",
+   "title": "Déploiement du BRP Teresa Magbanua au large d'Ilocos Norte",
+   "date": "2026-12-03",
+   "cat": "incident",
+   "impact": 1,
+   "src": "B",
+   "info": "2",
+   "place": "Au large d'Ilocos Norte",
+   "desc": "Les garde-côtes philippins ont envoyé leur navire amiral, le BRP Teresa Magbanua, pour faire face à des navires chinois menant des recherches jugées illégales dans la zone économique exclusive philippine au large d'Ilocos Norte.",
+   "source": "Manila Bulletin : https://mb.com.ph/2026/12/04/pcg-sends-brp-teresa-magbanua-to-challenge-chinese-vessels-off-ilocos-norte",
+   "lat": 18.2006,
+   "lng": 120.5937,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1458,6 +1474,22 @@
    "source": "The Manila Times",
    "title": "Déploiement militaire chinois près de Bajo de Masinloc",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPemg2TFZiMldSLUR3U3RuMkVBSnJ3M041UmpZVndLSnFab3pFZmprbWVnWDB2MUhxWV9ZbEVsN3M5RmhvRUVJS240d2hWN2dKYkhITklYTjdJd2puN29zdzNvbmxibTh2WG00MGltVDhmVF95ZFRKREc0TFdxZnpQMnI2d2VUZUJINmxnZGNremNuSXYzdk9rTTVnREgydWFlV0dlX0tfSmd6QldUTko1TTd1V0lQaWZBMXZydnZTLXlPa3PSAcMBQVVfeXFMT3poNkxWYjJXUi1Ed1N0bjJFQUpydzNONVJqWVZ3S0pxWm96RWZqa21lZ1gwdjFIcVlfWWxFbDdzOUZob0VFSUtuNHdoVjdnSmJISE5JWE43SXdqbjdvc3czb25sYm04dlhtNDBpbVQ4ZlRfeWRUSkRHNExXcWZ6UDJyNndlVGVCSDZsZ2Rja3pjbkl2M3ZPa001Z0RIMnVhZVdHZV9LX0pnekJXVE5KNU03dVdJUGlmQTF2cnZ2Uy15T2tz?oc=5"
+  },
+  {
+   "id": "n-manilabullet-20261203",
+   "date": "2026-12-03",
+   "note": "",
+   "source": "Manila Bulletin",
+   "title": "Déploiement du BRP Teresa Magbanua au large d'Ilocos Norte",
+   "url": "https://mb.com.ph/2026/12/04/pcg-sends-brp-teresa-magbanua-to-challenge-chinese-vessels-off-ilocos-norte"
+  },
+  {
+   "id": "n-abscbn-20261203",
+   "date": "2026-12-03",
+   "note": "",
+   "source": "ABS-CBN",
+   "title": "Déploiement du BRP Teresa Magbanua au large d'Ilocos Norte",
+   "url": "https://www.abs-cbn.com/news/nation/2026/12/3/pcg-deploys-flagship-to-challenge-chinese-vessels-conducting-illegal-research-in-ph-eez-2336"
   }
  ]
 }

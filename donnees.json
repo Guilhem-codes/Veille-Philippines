@@ -752,6 +752,22 @@
    "lat": 6.9167,
    "lng": 124.3833,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-048",
+   "ref": "PHCN-2026-048",
+   "title": "Attaque lors d'un règlement de rido à Maguindanao Norte",
+   "date": "2026-11-26",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "C",
+   "info": "2",
+   "place": "Barangay Sambolawan, Sultan Kudarat, Maguindanao del Norte",
+   "desc": "Un programme de règlement de différend familial a dégénéré en fusillade et attaque à la grenade à Sultan Kudarat, Maguindanao del Norte. Trois membres de la BIAF du MILF ont été blessés lors de ces violences impliquant le groupe du commandant Jun Barangay.",
+   "source": "Facebook : https://www.facebook.com/pnagovph/photos/3-hurt-as-rido-settlement-in-maguindanao-norte-turns-violent-by-edwin-fernandez/1574362344740214/",
+   "lat": 7.1556,
+   "lng": 124.2833,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1218,6 +1234,14 @@
    "source": "The Mindanao Sentinel",
    "title": "Deux hommes abattus dans une embuscade à Datu Anggal Midtimbang",
    "url": "https://themindanaosentinel.com/2026/11/two-men-shot-dead-in-motorcycle-ambush-in-datu-anggal-midtimbang/"
+  },
+  {
+   "id": "n-facebook-20261126",
+   "date": "2026-11-26",
+   "note": "",
+   "source": "Facebook",
+   "title": "Attaque lors d'un règlement de rido à Maguindanao Norte",
+   "url": "https://www.facebook.com/pnagovph/photos/3-hurt-as-rido-settlement-in-maguindanao-norte-turns-violent-by-edwin-fernandez/1574362344740214/"
   }
  ]
 }

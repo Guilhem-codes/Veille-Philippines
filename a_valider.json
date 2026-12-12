@@ -21,49 +21,6 @@
    "statut": "rejete"
   },
   {
-   "date": "2026-11-26",
-   "date_incertaine": false,
-   "titre": "Avertissement de la Chine à Tokyo",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Mer de Chine méridionale",
-   "lat": null,
-   "lng": null,
-   "resume": "La Chine a mis en garde le Japon contre toute escalade des différends en mer de Chine méridionale, alors que Tokyo renforce ses liens militaires avec les Philippines.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Modern Diplomacy",
-   "lien": "https://moderndiplomacy.eu/2026/11/26/china-warns-japan-against-escalating-south-china-sea-disputes-as-tokyo-deepens-philippines-military-ties/",
-   "autres_liens": [
-    {
-     "media": "Saudi Gazette",
-     "lien": "https://saudigazette.com.sa/article/666557/world/china-urges-japan-to-stop-stirring-up-south-china-sea-disputes"
-    }
-   ],
-   "ajoute_le": "2026-11-27",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-11-26",
-   "date_incertaine": false,
-   "titre": "Attaque lors d'un règlement de rido à Maguindanao Norte",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Barangay Sambolawan, Sultan Kudarat, Maguindanao del Norte",
-   "lat": 7.1556,
-   "lng": 124.2833,
-   "resume": "Un programme de règlement de différend familial a dégénéré en fusillade et attaque à la grenade à Sultan Kudarat, Maguindanao del Norte. Trois membres de la BIAF du MILF ont été blessés lors de ces violences impliquant le groupe du commandant Jun Barangay.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/pnagovph/photos/3-hurt-as-rido-settlement-in-maguindanao-norte-turns-violent-by-edwin-fernandez/1574362344740214/",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-27",
-   "statut": "valide"
-  },
-  {
    "date": "2026-11-27",
    "date_incertaine": false,
    "titre": "Le DND rejeste les diktats de Pékin sur les alliances",

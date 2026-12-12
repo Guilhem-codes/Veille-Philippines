@@ -912,6 +912,38 @@
    "lat": 18.2005,
    "lng": 120.5937,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-058",
+   "ref": "PHCN-2026-058",
+   "title": "Fusillades à Maguindanao del Sur",
+   "date": "2026-12-07",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "C",
+   "info": "2",
+   "place": "Datu Paglas et Buluan, Maguindanao del Sur",
+   "desc": "Deux fusillades distinctes ont eu lieu lundi soir dans les villes de Datu Paglas et Buluan, dans le Maguindanao del Sur. Un membre de la Barangay Peace Action Team a été arrêté après avoir prétendument tiré sur un adolescent de 14 ans à Datu Paglas, tandis qu'un suspect est mort dans l'autre incident.",
+   "source": "Facebook : https://www.facebook.com/pnagovph/photos/swift-police-response-solves-two-maguindanao-sur-shootings-by-edwin-fernandezcot/1586870830156032/",
+   "lat": 6.7833,
+   "lng": 124.8333,
+   "ex": ""
+  },
+  {
+   "id": "phcn-2026-059",
+   "ref": "PHCN-2026-059",
+   "title": "Tueur à gage tué et complice blessé à Maguindanao del Sur",
+   "date": "2026-12-07",
+   "cat": "terrestre",
+   "impact": 2,
+   "src": "B",
+   "info": "2",
+   "place": "Buluan, Maguindanao del Sur",
+   "desc": "Un prétendu tueur à gage a été tué et son complice a été blessé lors d'une fusillade avec des policiers à Buluan, dans la province de Maguindanao del Sur, lundi.",
+   "source": "philstar.com - RSS Nation : https://www.philstar.com/nation/2026/12/09/2575535/contract-killer-slain-maguindanao-shootout",
+   "lat": 6.7167,
+   "lng": 124.8167,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1522,6 +1554,22 @@
    "source": "Facebook",
    "title": "Navires chinois au large d'Ilocos Norte",
    "url": "https://www.facebook.com/gmanews/photos/a-third-chinese-vessel-has-joined-a-chinese-research-ship-and-its-china-coast-gu/1814288320742817/"
+  },
+  {
+   "id": "n-facebook-20261207",
+   "date": "2026-12-07",
+   "note": "",
+   "source": "Facebook",
+   "title": "Fusillades à Maguindanao del Sur",
+   "url": "https://www.facebook.com/pnagovph/photos/swift-police-response-solves-two-maguindanao-sur-shootings-by-edwin-fernandezcot/1586870830156032/"
+  },
+  {
+   "id": "n-philstarcomr-20261207",
+   "date": "2026-12-07",
+   "note": "",
+   "source": "philstar.com - RSS Nation",
+   "title": "Tueur à gage tué et complice blessé à Maguindanao del Sur",
+   "url": "https://www.philstar.com/nation/2026/12/09/2575535/contract-killer-slain-maguindanao-shootout"
   }
  ]
 }

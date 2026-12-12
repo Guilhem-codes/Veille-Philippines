@@ -768,6 +768,22 @@
    "lat": 7.1556,
    "lng": 124.2833,
    "ex": ""
+  },
+  {
+   "id": "phcn-2026-049",
+   "ref": "PHCN-2026-049",
+   "title": "Défi des garde-côtes philippins contre un navire de recherche chinois au large d'Ilocos Norte",
+   "date": "2026-11-28",
+   "cat": "incident",
+   "impact": 1,
+   "src": "C",
+   "info": "2",
+   "place": "Ilocos Norte",
+   "desc": "Les garde-côtes philippins ont déployé un aéronef pour contester la présence d'un navire de recherche chinois opérant dans la zone économique exclusive des Philippines au large de la province d'Ilocos Norte. L'incident s'est produit le samedi 28 novembre 2026.",
+   "source": "Mezha.net : https://mezha.net/eng/news/mezha-0f2c49af511c5bfef6af4e1e_philippines_challenges_chinese/",
+   "lat": 18.2,
+   "lng": 120.6,
+   "ex": ""
   }
  ],
  "actualites": [
@@ -1242,6 +1258,30 @@
    "source": "Facebook",
    "title": "Attaque lors d'un règlement de rido à Maguindanao Norte",
    "url": "https://www.facebook.com/pnagovph/photos/3-hurt-as-rido-settlement-in-maguindanao-norte-turns-violent-by-edwin-fernandez/1574362344740214/"
+  },
+  {
+   "id": "n-mezhanet-20261128",
+   "date": "2026-11-28",
+   "note": "",
+   "source": "Mezha.net",
+   "title": "Défi des garde-côtes philippins contre un navire de recherche chinois au large d'Ilocos Norte",
+   "url": "https://mezha.net/eng/news/mezha-0f2c49af511c5bfef6af4e1e_philippines_challenges_chinese/"
+  },
+  {
+   "id": "n-agenzianova-20261128",
+   "date": "2026-11-28",
+   "note": "",
+   "source": "Agenzia Nova",
+   "title": "Défi des garde-côtes philippins contre un navire de recherche chinois au large d'Ilocos Norte",
+   "url": "https://www.agenzianova.com/en/news/Philippine-Coast-Guard-detects-Chinese-research-vessel-in-our-waters/"
+  },
+  {
+   "id": "n-facebook-20261128",
+   "date": "2026-11-28",
+   "note": "",
+   "source": "Facebook",
+   "title": "Défi des garde-côtes philippins contre un navire de recherche chinois au large d'Ilocos Norte",
+   "url": "https://www.facebook.com/abscbnNEWS/posts/watch-the-philippine-coast-guard-pcg-deployed-an-aircraft-on-saturday-november-2/1786964763478772/"
   }
  ]
 }

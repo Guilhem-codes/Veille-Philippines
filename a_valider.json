@@ -2,25 +2,6 @@
  "mise_a_jour": "2026-12-12",
  "propositions": [
   {
-   "date": "2026-11-27",
-   "date_incertaine": false,
-   "titre": "Le DND rejeste les diktats de Pékin sur les alliances",
-   "cat": "diplo",
-   "impact": 1,
-   "lieu": "Manille",
-   "lat": 14.5995,
-   "lng": 120.9842,
-   "resume": "Le ministère de la Défense nationale philippin (DND) a déclaré que la Chine n'avait ni le droit ni la base morale pour dicter aux Philippines ses choix de partenaires de défense. Cette mise au point fait suite aux remarques de Pékin concernant l'accord de défense récemment signé entre Manille et l'Australie.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer News",
-   "lien": "https://newsinfo.inquirer.net/2347999/dnd-ph-does-not-need-beijings-permission-on-defense-ties",
-   "autres_liens": [],
-   "ajoute_le": "2026-11-27",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-28",
    "date_incertaine": false,
    "titre": "Trois blessés dans une explosion et des tirs à Maguindanao del Norte",
@@ -184,46 +165,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-11-28",
-   "date_incertaine": false,
-   "titre": "Navire de recherche chinois contesté au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Ilocos Norte",
-   "lat": 18.2045,
-   "lng": 120.7587,
-   "resume": "Les garde-côtes philippins ont déployé un aéronef pour interpeller le navire de recherche chinois Tan Suo Er Hao, opéré sans autorisation dans la zone économique exclusive des Philippines, à environ 49 milles nautiques au large d'Ilocos Norte.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Rappler",
-   "lien": "https://www.rappler.com/philippines/chinese-vessel-illegal-survey-waters-ilocos-norte/",
-   "autres_liens": [
-    {
-     "media": "Philstar.com",
-     "lien": "https://www.philstar.com/headlines/2026/11/30/2573627/pcg-challenges-chinese-ship-ilocos-norte"
-    },
-    {
-     "media": "GMA Network",
-     "lien": "https://www.gmanetwork.com/news/topstories/nation/1011109/chinese-research-ship-spotted-anew-inside-ph-waters-off-ilocos-norte/story/?amp"
-    },
-    {
-     "media": "Inquirer.net",
-     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ19URmFneFJMb0RJVXdXMXpWS29YYkxkdW1jeVdRNk9oTDdxRjBlZW9KbExYal9ncHFLM1E5V0NOS2RUN284bmNHa25vTHZGalJFUXh2QmF6LTkwY2lOWG53Q1JrcVo5S3VSSm9rcVFQcFU4OVZhTm5PZmxVSkJlbWRDZ3RDN0FMUDVTaFdrZUo3YjA2eDRvUVdkVHBUZG5nQVk0aVpB?oc=5"
-    },
-    {
-     "media": "Daily Tribune",
-     "lien": "https://tribune.net.ph/2026/11/29/pcg-spots-chinese-research-vessel-off-ilocos-norte"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/sunstardavaonews/photos/the-philippine-coast-guard-pcg-deployed-an-aircraft-on-saturday-november-28-2026/1644716994363176/"
-    }
-   ],
-   "ajoute_le": "2026-11-30",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-11-29",
    "date_incertaine": false,
    "titre": "Une infirmière grièvement blessée par balle à Cotabato",
@@ -241,34 +182,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-11-30",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-11-28",
-   "date_incertaine": false,
-   "titre": "Défi des garde-côtes philippins contre un navire de recherche chinois au large d'Ilocos Norte",
-   "cat": "incident",
-   "impact": 1,
-   "lieu": "Ilocos Norte",
-   "lat": 18.2,
-   "lng": 120.6,
-   "resume": "Les garde-côtes philippins ont déployé un aéronef pour contester la présence d'un navire de recherche chinois opérant dans la zone économique exclusive des Philippines au large de la province d'Ilocos Norte. L'incident s'est produit le samedi 28 novembre 2026.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Mezha.net",
-   "lien": "https://mezha.net/eng/news/mezha-0f2c49af511c5bfef6af4e1e_philippines_challenges_chinese/",
-   "autres_liens": [
-    {
-     "media": "Agenzia Nova",
-     "lien": "https://www.agenzianova.com/en/news/Philippine-Coast-Guard-detects-Chinese-research-vessel-in-our-waters/"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/abscbnNEWS/posts/watch-the-philippine-coast-guard-pcg-deployed-an-aircraft-on-saturday-november-2/1786964763478772/"
-    }
-   ],
-   "ajoute_le": "2026-11-30",
-   "statut": "valide"
   },
   {
    "date": "2026-11-29",

@@ -1,4 +1,181 @@
 {
- "mise_a_jour": "2026-12-12",
- "propositions": []
+ "mise_a_jour": "2026-12-13",
+ "propositions": [
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Visite du chef de l'AFP aux troupes sur les îles Pag-asa et Kota",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Île de Pag-asa",
+   "lat": 11.0503,
+   "lng": 114.2931,
+   "resume": "Le chef de l'armée philippine (AFP), le général Antonio Nafarrete, a visité les troupes stationnées sur les îles de Pag-asa et Kota pour saluer leur travail de sécurisation du groupe d'îles de Kalayaan. Il a également conféré des récompenses à des militaires, policiers et gardes-côtes à l'approche du 91e anniversaire de l'armée.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Manila Bulletin",
+   "lien": "https://mb.com.ph/2026/12/13/afp-chief-recognizes-troops-guarding-pag-asa-kota-islands-ahead-of-91st-anniversary",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/pnagovph/posts/afp-chief-honors-kalayaan-troops-leads-christmas-gift-giving-for-kids-by-darryl/1592775416232240/"
+    }
+   ],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Attaque armée contre une ambulance et un camp militaire à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "L'armée philippine a condamné une attaque armée menée contre une ambulance et un camp militaire à Maguindanao del Sur, qui a blessé quatre secouristes d'urgence. Les autorités locales et militaires enquêtent sur cet acte de violence.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2356875/military-condemns-attack-on-ambulance-army-camp-in-maguindanao-del-sur",
+   "autres_liens": [
+    {
+     "media": "Philstar.com",
+     "lien": "https://www.philstar.com/nation/2026/12/12/2576393/4-emergency-responders-hurt-maguindanao-del-sur-gun-attack"
+    }
+   ],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Deux adolescents blessés par balle à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux fusillades distinctes impliquant des adolescents ont eu lieu à Datu Paglas et Buluan, dans le Maguindanao del Sur, faisant deux blessés. La police nationale philippine a arrêté deux suspects et neutralisé un autre individu lors de ces opérations.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/pnp.pio/photos/two-teenagers-wounded-in-maguindanao-shootings-2-suspects-arrestedthe-philippine/1773891874782202/",
+   "autres_liens": [
+    {
+     "media": "ABS-CBN",
+     "lien": "https://www.abs-cbn.com/news/regions/2026/12/13/2-minors-wounded-in-maguindanao-shootings-1-suspect-killed-2-arrested-1022"
+    }
+   ],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Attaque contre un détachement de l'armée et une ambulance à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Quatre occupants d'une ambulance ont été blessés lors d'une attaque par des hommes armés visant un détachement de l'armée à Maguindanao del Sur. L'armée a condamné cette attaque simultanée contre les troupes gouvernementales et les secouristes civils.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "DZRH News",
+   "lien": "https://www.dzrh.com.ph/post/4-ambulance-occupants-wounded-in-gun-attack-on-army-detachment-in-maguindanao-del-sur",
+   "autres_liens": [
+    {
+     "media": "Inquirer News",
+     "lien": "https://newsinfo.inquirer.net/2356875/military-condemns-attack-on-ambulance-army-camp-in-maguindanao-del-sur"
+    },
+    {
+     "media": "astig.ph",
+     "lien": "https://astig.ph/gunmen-harass-army-detachment-shariff-aguak-ambulance-2026/"
+    }
+   ],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Deux femmes tuées lors d'incidents violents distincts à Lamitan",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Lamitan",
+   "lat": 6.65,
+   "lng": 122.1333,
+   "resume": "Deux femmes ont trouvé la mort dans des incidents violents séparés survenus à Lamitan. La police locale a ouvert une enquête pour élucider ces homicides.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "NewsLine Philippines",
+   "lien": "https://newsline.ph/two-women-die-in-separate-violent-incidents-in-lamitan-police-probe-killings/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Deux adolescents blessés par balles à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux adolescents ont été blessés par des tirs lors de fusindications distinctes à Maguindanao del Sur. Deux suspects ont été arrêtés par la suite.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "thechronicle.com.ph",
+   "lien": "https://thechronicle.com.ph/two-teenagers-wounded-in-maguindanao-del-sur-shootings-two-suspects-arrested/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Un policier inculpé par l'Ombudsman suite à des homicides à Cotabato",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato",
+   "lat": 7.21,
+   "lng": 124.24,
+   "resume": "L'Ombudsman a inculpé un officier de police impliqué dans des homicides commis lors d'une opération de perquisition à Cotabato.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2356540/ombudsman-charges-policeman-over-killings-in-cotabato-search-operation-2",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Attaque par armes à feu contre des secouristes à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Quatre intervenants d'urgence ont été blessés lors d'une attaque par armes à feu survenue à Maguindanao del Sur. L'incident implique des tirs contre ces équipes d'urgence, faisant quatre blessés.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/12/2576393/4-emergency-responders-hurt-maguindanao-del-sur-gun-attack/amp/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  }
+ ]
 }

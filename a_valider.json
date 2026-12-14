@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-13",
+ "mise_a_jour": "2026-12-14",
  "propositions": [
   {
    "date": "2026-12-11",
@@ -175,6 +175,100 @@
    "lien": "https://www.philstar.com/nation/2026/12/12/2576393/4-emergency-responders-hurt-maguindanao-del-sur-gun-attack/amp/",
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Attaque d'une ambulance à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Shariff Aguak, Maguindanao del Sur",
+   "lat": 6.8711,
+   "lng": 124.4253,
+   "resume": "Quatre membres du personnel d'urgence transportant un patient dans une ambulance depuis un hôpital ont été blessés lors d'une attaque par armes à feu à Shariff Aguak, dans la province de Maguindanao del Sur, le vendredi.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/14/2576622/4-ambulance-staff-wounded-gun-attack",
+   "autres_liens": [
+    {
+     "media": "Daily Tribune",
+     "lien": "https://tribune.net.ph/2026/12/14/army-condemns-ambulance-attack-that-wounded-3-in-maguindanao-del-sur"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Inspection des troupes dans les îles Kalayaan par le chef de l'AFP",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Îles Pag-asa et Kota, mer de Chine méridionale",
+   "lat": 11.0519,
+   "lng": 114.2678,
+   "resume": "Le chef des forces armées des Philippines, le général Antonio Nafarrete, a visité les troupes stationnées sur les îles de Pag-asa et de Kota pour inspecter les détachements militaires et saluer leur service dans le groupe d'îles Kalayaan.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Daily Tribune",
+   "lien": "https://tribune.net.ph/2026/12/13/afp-chief-inspects-military-detachments-in-west-philippine-sea",
+   "autres_liens": [
+    {
+     "media": "Philippine News Agency",
+     "lien": "https://www.pna.gov.ph/article/afp-chief-honors-kalayaan-troops-leads-christmas-gift-giving-for-kids"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/pnagovph/posts/armed-forces-of-the-philippines-chief-gen-antonio-nafarrete-visited-troops-stati/1593022289540886/"
+    },
+    {
+     "media": "thechronicle.com.ph",
+     "lien": "https://thechronicle.com.ph/pcg-supports-afp-chiefs-christmas-visit-to-kalayaan-island-group-reaffirms-commitment-to-west-philippine-sea/"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Commémoration des gardes-côtes chinois près du récif de Scarborough",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif de Scarborough, mer de Chine méridionale",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "Une flotte des garde-côtes chinois a rendu hommage aux victimes du massacre de Nankin dans les eaux situées au large du récif de Scarborough.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "联合早报",
+   "lien": "https://www.zaobao.com.sg/en/news/china/china-coast-guard-fleet-honours-nanjing-massacre-victims-waters-scarborough-shoal",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Inspection des détachements de Kalayaan par le chef des AFP",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Îles Spratleys",
+   "lat": null,
+   "lng": null,
+   "resume": "Le chef des forces armées philippines (AFP) a effectué une inspection des détachements militaires situés dans la municipalité de Kalayaan.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Daily Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yWk1vTVpKTGR3cS1YZG1KSng4WV9xZnpPOWpwdFp0ZW1OV3R5TmlRc2VmNkpaQW5EMzgtN0l4c1BIRlJRdFQ0dmc5czYwUF9xcDJEU01vbEd1SV84OTR1WmtBZW5uejUxdmViSl9zZVZpb0RXaUVCc1Qzb2lQQQ?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
    "statut": "à vérifier"
   }
  ]

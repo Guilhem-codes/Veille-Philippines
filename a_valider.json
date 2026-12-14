@@ -2,30 +2,6 @@
  "mise_a_jour": "2026-12-14",
  "propositions": [
   {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Visite du chef de l'AFP aux troupes sur les îles Pag-asa et Kota",
-   "cat": "militaire",
-   "impact": 1,
-   "lieu": "Île de Pag-asa",
-   "lat": 11.0503,
-   "lng": 114.2931,
-   "resume": "Le chef de l'armée philippine (AFP), le général Antonio Nafarrete, a visité les troupes stationnées sur les îles de Pag-asa et Kota pour saluer leur travail de sécurisation du groupe d'îles de Kalayaan. Il a également conféré des récompenses à des militaires, policiers et gardes-côtes à l'approche du 91e anniversaire de l'armée.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "Manila Bulletin",
-   "lien": "https://mb.com.ph/2026/12/13/afp-chief-recognizes-troops-guarding-pag-asa-kota-islands-ahead-of-91st-anniversary",
-   "autres_liens": [
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/pnagovph/posts/afp-chief-honors-kalayaan-troops-leads-christmas-gift-giving-for-kids-by-darryl/1592775416232240/"
-    }
-   ],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-07",
    "date_incertaine": false,
    "titre": "Deux adolescents blessés par balle à Maguindanao del Sur",
@@ -71,25 +47,6 @@
   {
    "date": "2026-12-12",
    "date_incertaine": false,
-   "titre": "Deux adolescents blessés par balles à Maguindanao del Sur",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Maguindanao del Sur",
-   "lat": null,
-   "lng": null,
-   "resume": "Deux adolescents ont été blessés par des tirs lors de fusindications distinctes à Maguindanao del Sur. Deux suspects ont été arrêtés par la suite.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "thechronicle.com.ph",
-   "lien": "https://thechronicle.com.ph/two-teenagers-wounded-in-maguindanao-del-sur-shootings-two-suspects-arrested/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
    "titre": "Un policier inculpé par l'Ombudsman suite à des homicides à Cotabato",
    "cat": "terrestre",
    "impact": 2,
@@ -105,25 +62,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Attaque par armes à feu contre des secouristes à Maguindanao del Sur",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Maguindanao del Sur",
-   "lat": null,
-   "lng": null,
-   "resume": "Quatre intervenants d'urgence ont été blessés lors d'une attaque par armes à feu survenue à Maguindanao del Sur. L'incident implique des tirs contre ces équipes d'urgence, faisant quatre blessés.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Philstar.com",
-   "lien": "https://www.philstar.com/nation/2026/12/12/2576393/4-emergency-responders-hurt-maguindanao-del-sur-gun-attack/amp/",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-11",

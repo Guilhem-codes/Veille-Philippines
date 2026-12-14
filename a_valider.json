@@ -2,30 +2,6 @@
  "mise_a_jour": "2026-12-14",
  "propositions": [
   {
-   "date": "2026-12-07",
-   "date_incertaine": false,
-   "titre": "Deux adolescents blessés par balle à Maguindanao del Sur",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Maguindanao del Sur",
-   "lat": null,
-   "lng": null,
-   "resume": "Deux fusillades distinctes impliquant des adolescents ont eu lieu à Datu Paglas et Buluan, dans le Maguindanao del Sur, faisant deux blessés. La police nationale philippine a arrêté deux suspects et neutralisé un autre individu lors de ces opérations.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "Facebook",
-   "lien": "https://www.facebook.com/pnp.pio/photos/two-teenagers-wounded-in-maguindanao-shootings-2-suspects-arrestedthe-philippine/1773891874782202/",
-   "autres_liens": [
-    {
-     "media": "ABS-CBN",
-     "lien": "https://www.abs-cbn.com/news/regions/2026/12/13/2-minors-wounded-in-maguindanao-shootings-1-suspect-killed-2-arrested-1022"
-    }
-   ],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-12",
    "date_incertaine": false,
    "titre": "Deux femmes tuées lors d'incidents violents distincts à Lamitan",
@@ -43,25 +19,6 @@
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-12",
-   "date_incertaine": false,
-   "titre": "Un policier inculpé par l'Ombudsman suite à des homicides à Cotabato",
-   "cat": "terrestre",
-   "impact": 2,
-   "lieu": "Cotabato",
-   "lat": 7.21,
-   "lng": 124.24,
-   "resume": "L'Ombudsman a inculpé un officier de police impliqué dans des homicides commis lors d'une opération de perquisition à Cotabato.",
-   "incomplet": false,
-   "src": "B",
-   "info": "2",
-   "media": "Inquirer.net",
-   "lien": "https://newsinfo.inquirer.net/2356540/ombudsman-charges-policeman-over-killings-in-cotabato-search-operation-2",
-   "autres_liens": [],
-   "ajoute_le": "2026-12-13",
-   "statut": "rejete"
   },
   {
    "date": "2026-12-11",
@@ -86,38 +43,6 @@
    ],
    "ajoute_le": "2026-12-14",
    "statut": "à vérifier"
-  },
-  {
-   "date": "2026-12-11",
-   "date_incertaine": false,
-   "titre": "Inspection des troupes dans les îles Kalayaan par le chef de l'AFP",
-   "cat": "militaire",
-   "impact": 1,
-   "lieu": "Îles Pag-asa et Kota, mer de Chine méridionale",
-   "lat": 11.0519,
-   "lng": 114.2678,
-   "resume": "Le chef des forces armées des Philippines, le général Antonio Nafarrete, a visité les troupes stationnées sur les îles de Pag-asa et de Kota pour inspecter les détachements militaires et saluer leur service dans le groupe d'îles Kalayaan.",
-   "incomplet": false,
-   "src": "A",
-   "info": "2",
-   "media": "Daily Tribune",
-   "lien": "https://tribune.net.ph/2026/12/13/afp-chief-inspects-military-detachments-in-west-philippine-sea",
-   "autres_liens": [
-    {
-     "media": "Philippine News Agency",
-     "lien": "https://www.pna.gov.ph/article/afp-chief-honors-kalayaan-troops-leads-christmas-gift-giving-for-kids"
-    },
-    {
-     "media": "Facebook",
-     "lien": "https://www.facebook.com/pnagovph/posts/armed-forces-of-the-philippines-chief-gen-antonio-nafarrete-visited-troops-stati/1593022289540886/"
-    },
-    {
-     "media": "thechronicle.com.ph",
-     "lien": "https://thechronicle.com.ph/pcg-supports-afp-chiefs-christmas-visit-to-kalayaan-island-group-reaffirms-commitment-to-west-philippine-sea/"
-    }
-   ],
-   "ajoute_le": "2026-12-14",
-   "statut": "rejete"
   }
  ]
 }

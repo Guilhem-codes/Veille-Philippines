@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-14",
+ "mise_a_jour": "2026-12-15",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -42,6 +42,44 @@
     }
    ],
    "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Visite du chef d'état-major de l'AFP dans les îles Kalayaan",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Groupe d'îles Kalayaan",
+   "lat": null,
+   "lng": null,
+   "resume": "Le chef d'état-major des forces armées philippines (AFP), le général Nafarrete, a visité les soldats et les installations militaires sur certaines îles du groupe d'îles Kalayaan en mer de Chine occidentale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PTVph/videos/sentrobalita-mga-sundalo-at-pasilidad-sa-ilang-isla-sa-kalayaan-island-group-sa/1644635226709654/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Poursuite contre un caporal de police après un mandat mortel à Cotabato",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato",
+   "lat": null,
+   "lng": null,
+   "resume": "La police a reçu un rappel sur les règles d'engagement suite à une affaire ouverte par le Médiateur contre un caporal de police impliqué dans l'exécution mortelle d'un mandat d'arrêt à Cotabato.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Manila Bulletin",
+   "lien": "https://mb.com.ph/2026/12/14/cops-reminded-of-rules-of-engagement-after-ombudsmans-case-vs-police-corporal-over-fatal-service-of-warrant-in-cotabato",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
    "statut": "à vérifier"
   }
  ]

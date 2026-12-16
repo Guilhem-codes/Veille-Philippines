@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-15",
+ "mise_a_jour": "2026-12-16",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -80,6 +80,73 @@
    "lien": "https://mb.com.ph/2026/12/14/cops-reminded-of-rules-of-engagement-after-ombudsmans-case-vs-police-corporal-over-fatal-service-of-warrant-in-cotabato",
    "autres_liens": [],
    "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Fin de l'exercice maritime Sama Sama aux Philippines",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Baie de Subic et Luzon",
+   "lat": 14.8256,
+   "lng": 120.2731,
+   "resume": "Les forces navales des États-Unis, des Philippines et de pays partenaires ont achevé l'exercice maritime multilatéral Sama Sama. L'entraînement s'est déroulé du 30 novembre au vendredi précédent dans la baie de Subic et au large de Luçon, sans participation de navires de combat de surface américains.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "USNI News",
+   "lien": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
+   "autres_liens": [
+    {
+     "media": "USNI News",
+     "lien": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint"
+    }
+   ],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Meurtre d'un paramilitaire autochtone à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "L'armée a condamné le meurtre d'un membre d'une milice paramilitaire autochtone (IP) survenu dans la province de Maguindanao del Sur. Aucun détail supplémentaire sur les auteurs n'a été immédiatement fourni dans le texte.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaEdWRVRXNGprN0c3bE83RUFtSDRHcFZuSlVaSlFBcHpzcFU4ZWhPTFpxVVNuX3VINFFEOG5YeDc2UU5wbUdPVC1LUzZxVDZpNkk5MnVNZ0tEY0hYRDZJeXZ4amZacU9Sd3hpNHo1Vk1WclJ5empOU3owTmxsaEd4UGY0X29PRTR0LXYwdThUb2lDUXV4elZvZXZjQ3dvTzNiel9j0gGoAUFVX3lxTFBGM0RGY1JEWFV4dkNiV0pBbENxWXJzbHBjZFEtSE1qUFZfSmdpUTFkdHVjX0V6cmg3bTY5VFFWNGt5SHYzcjJaNXhBcFRlOGN6eFQ1dkpFT1Y4bzJrRG0taWZqY05JeFYweks5Y2llaEtSTmEtRy1UREQtNHhKb1dmNWgzQU9YZE1tdFpFb1htb2hidXBfc1dQQy1GS2lWTjNMY1hWbXE2UA?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "L'armée philippine recense 26 navires chinois en mer de Chine méridionale",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Mer de Chine occidentale",
+   "lat": null,
+   "lng": null,
+   "resume": "Les Forces armées des Philippines ont indiqué avoir surveillé la présence de 26 navires chinois dans plusieurs zones de la mer de Chine occidentale entre le 8 et le 14 décembre 2026.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "GMA Network",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1012782/afp-monitors-26-chinese-vessels-in-wps-over-past-week/story/",
+   "autres_liens": [
+    {
+     "media": "GMA News Online / News / Nation",
+     "lien": "https://www.gmanetwork.com/news/topstories/nation/1012782/afp-monitors-26-chinese-vessels-in-wps-over-past-week/story/"
+    }
+   ],
+   "ajoute_le": "2026-12-16",
    "statut": "à vérifier"
   }
  ]

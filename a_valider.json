@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-16",
+ "mise_a_jour": "2026-12-17",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -147,6 +147,135 @@
     }
    ],
    "ajoute_le": "2026-12-16",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Assassinat d'un ex-chef de village et de son épouse à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Un ancien chef de village et son épouse ont été tués lors d'une embuscade dans la province de Maguindanao del Sur. L'attaque s'inscrit dans les violences armées locales suivies dans la région.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/16/2577249/ex-village-chief-wife-killed-maguindanao-del-sur-ambush",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Explosion d'une bombe dans une place publique à Cotabato City",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato City",
+   "lat": 7.2236,
+   "lng": 124.2467,
+   "resume": "Une explosion a secoué une place publique du Barangay Poblacion 5 à Cotabato City vers 22 heures, peu après une manifestation politique de soutien à la vice-présidente Sara Duterte. Selon la police, aucune victime ni blessé n'est à déplorer, et les enquêteurs cherchent à déterminer si l'engin était une grenade ou un explosif improvisé.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/rapplerdotcom/posts/an-explosion-rocks-a-public-plaza-in-barangay-poblacion-5-in-cotabato-city-at-ar/1734182702077124/",
+   "autres_liens": [
+    {
+     "media": "GMA Network",
+     "lien": "https://www.gmanetwork.com/news/topstories/regions/1012881/explosion-rocks-cotabato-city-plaza-following-peace-rally-supporting-vp-sara/story/"
+    }
+   ],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Un père et son fils abattus à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Un père et son fils ont été tués par balle dans la province de Maguindanao del Sur. Cet homicide par arme à feu s'ajoute aux incidents de sécurité intérieure recensés dans la zone.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVJubnNEQk5ZdlY0R3VoTF82ZmFCR3A1S3pYYUY2cHNTbXFILS1ZUldfR1N0MHJOYU02eUJFVDVPckNNZTNac1AxNmcyVWcyby1QWDl4TUFjMGhTNm9rX0xDMG1adTVVTFc1Y2lmT09ObzlveHZ5d2l1U2pRemhmV1ctWHgwODFiaHNUMjZLdjbSAZYBQVVfeXFMUE1BTW9SYXRjUXUxT3JlQWNYU3Nmdm5MekJDdEVWU21fNWdNejBNOUU1bGQ3a0RyaUJPbzl3NTM2OFN6cnM2SFc2SEVuZjZJWDd1VU1fQzg5bFJjSnk4X3pVZlNqZ0taNmtMcnI1M0ZuRzFDQ2U3WnEwMGwzbUxOR256M19LYk5lY1I0U2tXc3BvaWhna2x3?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Sept blessés dans une attaque armée à Cotabato",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato",
+   "lat": null,
+   "lng": null,
+   "resume": "Sept personnes ont été blessées lors d'une fusillade perpétrée dans une ville de la province de Cotabato. Les autorités locales enquêtent sur cette attaque armée.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/16/2577250/7-hurt-cotabato-town-gun-attack",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Explosion de grenade à Cotabato City",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato City",
+   "lat": 7.2208,
+   "lng": 124.2467,
+   "resume": "Une explosion de grenade a retenti sur une place de Cotabato City à l'issue d'un rassemblement de prière pro-Sara. L'incident n'a pas encore détaillé de bilan précis de victimes dans les premiers rapports.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2359072/grenade-blast-rocks-cotabato-city-plaza-after-pro-vp-sara-prayer-rally",
+   "autres_liens": [
+    {
+     "media": "Cebu Daily News",
+     "lien": "https://cebudailynews.inquirer.net/794962/grenade-explodes-in-cotabato-city-plaza-after-pro-vp-sara-prayer-rally"
+    }
+   ],
+   "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Attaque armée dans la province de Cotabato",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Barangay Dunguan, Nabalawag, Cotabato",
+   "lat": null,
+   "lng": null,
+   "resume": "Sept hommes moros ont été blessés par de multiples balles lors d'une attaque armée perpétrée mardi soir dans le barangay Dunguan, situé dans la zone géographique spéciale de Bangsamoro dans la province de Cotabato.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/16/2577250/7-hurt-cotabato-town-gun-attack",
+   "autres_liens": [
+    {
+     "media": "Inquirer.net",
+     "lien": "https://newsinfo.inquirer.net/2358579/7-people-hurt-in-barmm-gun-attack"
+    }
+   ],
+   "ajoute_le": "2026-12-17",
    "statut": "à vérifier"
   }
  ]

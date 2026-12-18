@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-17",
+ "mise_a_jour": "2026-12-18",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -276,6 +276,77 @@
     }
    ],
    "ajoute_le": "2026-12-17",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Attaque armée à Datu Unsay",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Datu Unsay, Maguindanao del Sur",
+   "lat": 6.8481,
+   "lng": 124.4447,
+   "resume": "Un agriculteur et son fils de 13 ans ont été tués, tandis que deux autres personnes ont été blessées lors d'une attaque menée par des agresseurs non identifiés à Datu Unsay, dans la province de Maguindanao del Sur, mercredi soir.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/18/2577537/2-killed-maguindanao-gun-attack",
+   "autres_liens": [
+    {
+     "media": "Philstar.com",
+     "lien": "https://www.philstar.com/nation/2026/12/18/2577537/2-killed-maguindanao-gun-attack"
+    },
+    {
+     "media": "Philstar.com",
+     "lien": "https://www.philstar.com/nation/2026/12/17/2577471/farmer-son-killed-2-children-wounded-maguindanao-del-sur-shooting"
+    }
+   ],
+   "ajoute_le": "2026-12-18",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-16",
+   "date_incertaine": false,
+   "titre": "Explosion d'une grenade ou munition à Cotabato City",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato City",
+   "lat": 7.2236,
+   "lng": 124.2467,
+   "resume": "Une explosion a secoué une place de Cotabato City, provoquant la panique parmi les résidents quelques minutes après un rassemblement pro-Sara. La police enquête pour déterminer s'il s'agit d'une grenade ou d'un projectile M203.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/17/2577477/explosion-rocks-cotabato-city-plaza-sparks-panic-among-residents",
+   "autres_liens": [
+    {
+     "media": "astig.ph",
+     "lien": "https://astig.ph/cotabato-city-plaza-explosion-pro-sara-rally-2026/"
+    }
+   ],
+   "ajoute_le": "2026-12-18",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-17",
+   "date_incertaine": false,
+   "titre": "Deux personnes tuées dans une attaque armée à Maguindanao",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux personnes ont été tuées lors d'une attaque par arme à feu dans la province de Maguindanao. L'événement est mentionné parmi les brèves de presse locales.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PhilippineSTAR/posts/nation-headlines-friday-december-18-2026-subscribe-to-the-paper-4-chinese-nabbed/1742085554621983/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-18",
    "statut": "à vérifier"
   }
  ]

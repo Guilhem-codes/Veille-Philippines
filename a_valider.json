@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-19",
+ "mise_a_jour": "2026-12-20",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -509,6 +509,30 @@
     }
    ],
    "ajoute_le": "2026-12-19",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Affrontements entre l'armée et le BIFF à Maguindanao",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Des combats armés ont opposé des membres du BIFF et l'armée à Maguindanao, entraînant la mort de sept membres du groupe armé et d'un soldat. Ces affrontements ont également provoqué le déplacement de plus de 1 000 familles dans trois municipalités.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://qa.philstar.com/nation/2026/12/19/2577917/7-biff-members-soldier-killed-maguindanao-gunfights",
+   "autres_liens": [
+    {
+     "media": "PhilNews",
+     "lien": "https://philnews.ph/2026/12/20/7-biff-members-1-soldier-killed-in-maguindanao-del-sur-clashes-1000-families-flee-three-towns/"
+    }
+   ],
+   "ajoute_le": "2026-12-20",
    "statut": "à vérifier"
   }
  ]

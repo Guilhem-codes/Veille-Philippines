@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-20",
+ "mise_a_jour": "2026-12-21",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -533,6 +533,209 @@
     }
    ],
    "ajoute_le": "2026-12-20",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Évacuation médicale d'un capitaine chinois au large d'Eastern Samar",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Eastern Samar",
+   "lat": null,
+   "lng": null,
+   "resume": "Les Gardes-côtes philippins (PCG) ont évacué un capitaine de navire chinois souffrant de palpitations cardiaques au large de la province d'Eastern Samar.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://globalnation.inquirer.net/353387/pcg-evacuates-ailing-chinese-ship-captain-off-eastern-samar",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/gmanews/posts/pcg-evacuates-chinese-ship-captain-with-heart-palpitations-off-eastern-samar/1844680381036944/"
+    }
+   ],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-19",
+   "date_incertaine": false,
+   "titre": "Règlement d'un conflit de clan (rido) à Basilan par l'armée et les autorités locales",
+   "cat": "terrestre",
+   "impact": 1,
+   "lieu": "Basilan",
+   "lat": null,
+   "lng": null,
+   "resume": "L'armée philippine et les dirigeants locaux ont réussi à négocier et à arbitrer un règlement de rido (conflit de clan) dans la province de Basilan.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The Manila Times",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjR5OEV4NndsTnRfRVRfZHZ1SUJRM3ZHeHEyMV9JYXhWRVljd0UyOUl1d0ZKcHlTcURjWVpXMzVkSW44SWZaVXlpMVlYMXh1RjNZeFhxbTB1aWE2ZzJyRmFJOW9WaDhRWHFvYmpWSzVOVUVMUXFiRVJHVDlvQVdKZEVBbjhnTjJhQVhuQUt2YU94SHdCWmhHeUI4eFJ1OUp4V0M5UGxUZnhnSHfSAbABQVVfeXFMTlBXVnQtVUwtckE1V0NtMWphRV9RSmpTVU1Wel9ycU9jLWRTcGdYUXdJY05UbWpWSWJCcm5sQkFObFFXYU1HZjB4cy1JaFdzV2lnbXp2UFg3MFFVUTNGT0RwN0hvSVlwbkhCdFZrUllXTGJONm9pZlA2TTctVC1tVzJHeW5vSkZnN3N3MHBsS0xoMmp4bGtwWnRNU0otZTVHTzkxSUJFdEtSaDNjRWY5UUg?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Aide humanitaire aux déplacés suite à des affrontements à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 1,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Le gouvernement de la BARMM et l'armée ont fourni de l'aide humanitaire à environ 10 000 personnes déplacées à la suite d'affrontements récents dans la province de Maguindanao del Sur.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2360985/barmm-army-extend-aid-to-10000-evacuees-in-maguindanao-del-sur",
+   "autres_liens": [
+    {
+     "media": "Philstar.com",
+     "lien": "https://www.philstar.com/nation/2026/12/20/2578074/maguindanao-del-sur-evacuees-receive-relief-aid-after-clashes"
+    }
+   ],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Appel du NSA Oban à une action régionale contre la coercition en mer de Chine méridionale",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Mer de Chine méridionale",
+   "lat": null,
+   "lng": null,
+   "resume": "Le conseiller à la sécurité nationale (NSA) Oban a exhorté à une action régionale pour prévenir les conflits et résister aux pressions et à la coercition en mer de Chine occidentale / mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "thechronicle.com.ph",
+   "lien": "https://thechronicle.com.ph/nsa-oban-urges-regional-action-to-prevent-conflict-resist-coercion-in-west-philippine-sea/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Évacuation d'un capitaine chinois au large d'Eastern Samar",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Eastern Samar",
+   "lat": null,
+   "lng": null,
+   "resume": "Les garde-côtes philippins (PCG) ont évacué le capitaine d'un navire chinois souffrant de palpitations cardiaques au large de la province d'Eastern Samar.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA Network",
+   "lien": "https://www.gmanetwork.com/news/topstories/regions/1013254/pcg-evacuates-chinese-ship-captain-with-heart-palpitations-off-eastern-samar/story/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Échange verbal entre Jay Tarriela et Robin Padilla concernant la Chine et la Malaisie",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Philippines",
+   "lat": null,
+   "lng": null,
+   "resume": "Le commodore Jay Tarriela et le sénateur Robin Padilla ont eu un échange verbal public, Tarriela reprochant à Padilla d'exprimer de la frustration envers la Chine de la même manière qu'envers la Malaisie.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://www.inquirer.net/499684/tarriela-to-padilla-be-frustrated-with-china-as-you-are-with-malaysia/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Affrontements entre l'armée et le BIFF à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Des combats entre l'armée et des éléments soupçonnés d'appartenir au BIFF à Maguindanao del Sur ont fait 8 morts et ont déplacé plus de 1 000 familles au cours du week-end.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "NewsLine Philippines",
+   "lien": "https://newsline.ph/clashes-in-maguindanao-del-sur-leave-soldier-seven-biff-members-dead-military-vehicles-damaged-thousands-of-families-displaced/",
+   "autres_liens": [
+    {
+     "media": "Daily Tribune",
+     "lien": "https://tribune.net.ph/2026/12/21/army-suspected-biff-clashes-displace-1000-in-maguindanao-del-sur"
+    },
+    {
+     "media": "Inquirer News",
+     "lien": "https://newsinfo.inquirer.net/2360985/barmm-army-extend-aid-to-10000-evacuees-in-maguindanao-del-sur"
+    }
+   ],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Échange verbal entre Robin Padilla et Jay Tarriela sur des Philippins emprisonnés à Sabah",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Manille",
+   "lat": null,
+   "lng": null,
+   "resume": "Le sénateur Robinhood Padilla et le porte-parole des garde-côtes philippins, le contre-amiral Jay Tarriela, ont eu un échange verbal tendu concernant le cas de sept ressortissants philippins, dont deux policiers et cinq civils bangsamoros, condamnés à 15 ans de prison à Lahad Datu dans l'État de Sabah en Malaisie.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA News Online / News / Nation",
+   "lien": "https://www.gmanetwork.com/news/topstories/nation/1013232/robin-padilla-jay-tarriela-trade-words-over-7-filipinos-jailed-in-sabah/story/",
+   "autres_liens": [
+    {
+     "media": "ABS-CBN",
+     "lien": "https://www.abs-cbn.com/news/nation/2026/12/20/tarriela-responds-to-padilla-over-issue-of-pinoys-sentenced-in-sabah-2029"
+    },
+    {
+     "media": "Palawan News",
+     "lien": "https://palawan-news.com/tarriela-to-padilla-on-sabah-case-hindi-po-ito-pananahimik/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFRxWGZKa05RbDUxYUo3Y1lFSHJqNFMyejhhMVQ3cXJwYVE2ajZRMjRqaVlxMjEyd0MzM1BtYW1JdkVBZV9EY3N5b1JLWXlCMVBhLWxvVnRYaHRlYXFvcHN2c3VZZDZ4endnTVRVSFpDVE83aElLUm5waGJFRC1jUlBZZ3JRMTIwY2hfVW5sc0Z5dUExdzlyZ2FlNXpFeTVmT290Sy1kSHQzWS1DbEp0RXU2QmdJaWh3bTBGcnlhTWdULTdQRXMw?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-21",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-20",
+   "date_incertaine": false,
+   "titre": "Arrestation de recruteurs et sauvetage de Philippins à Zamboanga",
+   "cat": "terrestre",
+   "impact": 1,
+   "lieu": "Zamboanga",
+   "lat": 6.9214,
+   "lng": 122.079,
+   "resume": "Deux recruteurs ont été arrêtés et six Philippins ont été secourus à Zamboanga. Ces derniers avaient été attirés par des promesses de salaire mensuel élevé et de primes pour aller combattre en Russie.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "PhilNews",
+   "lien": "https://philnews.ph/2026/12/20/2-recruiters-arrested-6-filipinos-rescued-zamboanga-russia-recruitment/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-21",
    "statut": "à vérifier"
   }
  ]

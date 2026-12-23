@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-22",
+ "mise_a_jour": "2026-12-23",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -869,6 +869,49 @@
    "lien": "https://newsinfo.inquirer.net/2361476/army-honors-brings-home-fallen-ilocano-soldier",
    "autres_liens": [],
    "ajoute_le": "2026-12-22",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Un Marine tué et un autre blessé dans une explosion à Cotabato City",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato City",
+   "lat": 7.2208,
+   "lng": 124.2467,
+   "resume": "Une explosion survenue à Cotabato City a entraîné la mort d'un soldat des Marines et a blessé un autre militaire. L'incident s'est produit dans la zone de sécurité intérieure de Mindanao.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA Network",
+   "lien": "https://www.gmanetwork.com/news/topstories/regions/1013485/1-marine-killed-another-hurt-in-cotabato-city-explosion/story/",
+   "autres_liens": [
+    {
+     "media": "Inquirer.net",
+     "lien": "https://newsinfo.inquirer.net/2361982/cotabato-city-blast-kills-marine-soldier-hurts-another"
+    }
+   ],
+   "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-21",
+   "date_incertaine": false,
+   "titre": "Explosion mortelle à Cotabato City",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato City, Barangay Rosary Heights 5",
+   "lat": 7.2247,
+   "lng": 124.2456,
+   "resume": "Un membre du Corps des Marines philippin a été tué et un autre a été blessé dans une explosion survenue lundi soir à Cotabato City. Selon le maire de la ville Bruce Matabalao, la déflagration s'est produite le long de la 8e rue dans le Barangay Rosary Heights 5 à 18h48.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/gmanews/photos/trigger-warning-sensitive-content-involving-death-of-an-individual-be-responsibl/1848482353990080/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-23",
    "statut": "à vérifier"
   }
  ]

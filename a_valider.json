@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-23",
+ "mise_a_jour": "2026-12-24",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -912,6 +912,176 @@
    "lien": "https://www.facebook.com/gmanews/photos/trigger-warning-sensitive-content-involving-death-of-an-individual-be-responsibl/1848482353990080/",
    "autres_liens": [],
    "ajoute_le": "2026-12-23",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Patrouilles chinoises près du récif Sabina",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif Sabina",
+   "lat": 9.945,
+   "lng": 116.313,
+   "resume": "La Chine mène des patrouilles près du récif Sabina dans le cadre de ses efforts pour imposer une présence de routine dans les eaux contestées de la mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "South China Morning Post",
+   "lien": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Honneurs pour quatre soldats blessés à Maguindanao del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Maguindanao del Sur",
+   "lat": null,
+   "lng": null,
+   "resume": "Le chef du commandement de Mindanao occidental (Westmincom) a honoré quatre soldats blessés au combat dans la province de Maguindanao del Sur.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://newsinfo.inquirer.net/2362849/westmincom-chief-honors-4-wounded-soldiers-in-maguindanao-del-sur",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Un Marine tué et un autre blessé dans une explosion à Cotabato",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato",
+   "lat": 7.223,
+   "lng": 124.246,
+   "resume": "Un soldat de la marine âgé de 24 ans a été tué et un autre a été blessé lors d'une explosion survenue un mardi soir dans le barangay Rosary Heights 5.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/24/2578745/marine-killed-another-hurt-cotabato-explosion",
+   "autres_liens": [
+    {
+     "media": "philstar.com - RSS Nation",
+     "lien": "https://www.philstar.com/nation/2026/12/24/2578745/marine-killed-another-hurt-cotabato-explosion"
+    }
+   ],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Fin de combats d'une semaine à Maguindanao",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Maguindanao",
+   "lat": null,
+   "lng": null,
+   "resume": "L'armée philippine a mis fin à une semaine d'affrontements à Maguindanao qui ont entraîné la mort de sept combattants du BIFF et d'un soldat.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Bilyonaryo Business",
+   "lien": "https://bnc.bilyonaryo.com/army-ends-weeklong-maguindanao-clashes-that-killed-7-biff-fighters-soldier/news/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Attentat à l'explosif à Cotabato City",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato City",
+   "lat": 7.2236,
+   "lng": 124.2467,
+   "resume": "Un soldat de la marine philippine a été tué et un sergent a été blessé dans un attentat à la bombe à Cotabato City. L'explosion s'est produite après la messe de Simbang Gabi. Une récompense a été offerte pour obtenir des informations sur les auteurs.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Philstar.com",
+   "lien": "https://www.philstar.com/nation/2026/12/23/2578725/marine-private-killed-sergeant-hurt-cotabato-city-bombing",
+   "autres_liens": [
+    {
+     "media": "MindaNews",
+     "lien": "https://mindanews.com/top-stories/2026/12/marine-killed-in-cotabato-city-blast-after-simbang-gabi/"
+    },
+    {
+     "media": "Magzter",
+     "lien": "https://www.magzter.com/stories/newspaper/Manila-Bulletin/MARINE-KILLED-IN-COTABATO-CITY-BOMB-BLAST"
+    },
+    {
+     "media": "NewsCord",
+     "lien": "https://newscord.org/article/explosion-kills-marine-wounds-another-in-cotabato-city--Story_20261223_CotabatoblastkillsMa079df95c"
+    }
+   ],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Patrouilles chinoises près du récif Sabina",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif Sabina, mer de Chine méridionale",
+   "lat": 9.445,
+   "lng": 116.315,
+   "resume": "Des navires chinois effectuent des patrouilles près du récif Sabina dans le cadre d'une volonté d'établir une présence de routine dans les eaux contestées.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "South China Morning Post",
+   "lien": "https://amp.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Présence accrue des navires d'État chinois près des câbles sous-marins du détroit de Luçon",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Détroit de Luçon",
+   "lat": null,
+   "lng": null,
+   "resume": "Les navires d'État chinois passent désormais six fois plus de temps à proximité des câbles sous-marins situés dans le détroit de Luçon.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Hellenic Shipping News",
+   "lien": "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-23",
+   "date_incertaine": false,
+   "titre": "Explosion à Cotabato City : un soldat tué et un autre blessé",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato City",
+   "lat": 7.2208,
+   "lng": 124.2469,
+   "resume": "Un soldat a été tué et son collègue a été blessé lors d'une explosion survenue à Cotabato City. L'incident implique des membres des forces de sécurité dans cette zone de Mindanao.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Bombo Radyo Vigan",
+   "lien": "https://vigan.bomboradyo.com/suldalonatay-katrabahuan-na-nadangran-iti-panagbettak-idiay-cotabato-city/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-24",
    "statut": "à vérifier"
   }
  ]

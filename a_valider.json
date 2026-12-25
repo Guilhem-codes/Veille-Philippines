@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-24",
+ "mise_a_jour": "2026-12-25",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -1082,6 +1082,139 @@
    "lien": "https://vigan.bomboradyo.com/suldalonatay-katrabahuan-na-nadangran-iti-panagbettak-idiay-cotabato-city/",
    "autres_liens": [],
    "ajoute_le": "2026-12-24",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Alerte du secrétaire à la Défense philippin sur les actions chinoises",
+   "cat": "diplo",
+   "impact": 2,
+   "lieu": "Philippines",
+   "lat": null,
+   "lng": null,
+   "resume": "Le secrétaire philippin à la Défense, Gilberto Teodoro, a exprimé de vives inquiétudes concernant les mouvements et les actions de la Chine en mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Asia News Network",
+   "lien": "https://asianews.network/philippine-defence-secretary-teodoro-sounds-alarm-on-chinese-moves-in-south-china-sea/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Mort d'un soldat dans un attentat à la bombe contre une chapelle à Cotabato",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato",
+   "lat": null,
+   "lng": null,
+   "resume": "Un soldat a été tué dans l'explosion d'une bombe dans une chapelle à Cotabato. Les Marines et la police locale ont promis de retrouver les responsables de cet attentat.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Manila Bulletin",
+   "lien": "https://mb.com.ph/2026/12/25/marines-police-vow-justice-after-death-of-soldier-in-cotabato-chapel-bombing",
+   "autres_liens": [
+    {
+     "media": "Manila Bulletin",
+     "lien": "https://tempo.mb.com.ph/2026/12/25/marines-cops-hunt-cotabato-chapel-bombers"
+    }
+   ],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Visite du chef de l'AFP aux avant-postes de Palawan",
+   "cat": "militaire",
+   "impact": 1,
+   "lieu": "Île de Balabac et récif Rizal",
+   "lat": 7.9833,
+   "lng": 117.0333,
+   "resume": "Le chef d'état-major des forces armées des Philippines, le général Antonio G. Nafarrete, a effectué une visite surprise le 24 décembre auprès des troupes stationnées à la base aérienne de l'île de Balabac et à la station du récif Rizal.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Latest News - Manila Bulletin",
+   "lien": "https://mb.com.ph/article/10949838/philippines/national/no-santa-needed-troops-guarding-west-ph-sea-get-surprise-holiday-visit-from-afp-chief",
+   "autres_liens": [
+    {
+     "media": "Palawan News",
+     "lien": "https://palawan-news.com/afp-chief-checks-troops-guarding-palawans-southern-waters-west-philippine-sea/"
+    }
+   ],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Trois navires chinois repérés près de l'île de Mavulis à Batanes",
+   "cat": "incident",
+   "impact": 2,
+   "lieu": "Île de Mavulis, Batanes",
+   "lat": 21.0667,
+   "lng": 121.9667,
+   "resume": "Trois navires chinois ont été observés au large de l'île de Mavulis dans la province des Batanes par des observateurs maritimes.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer.net",
+   "lien": "https://www.inquirer.net/500099/3-chinese-ships-spotted-off-batanes-mavulis-island-monitor/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Attentat à la bombe dans une chapelle à Cotabato",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Cotabato",
+   "lat": 7.2239,
+   "lng": 124.2467,
+   "resume": "Un attentat à la bombe est survenu lors d'une messe de misa de gallo dans une chapelle à Cotabato City, entraînant la mort d'un commando de la marine et blessant un autre soldat. Les forces de la marine et de la police nationale philippine se sont engagées à traquer les suspects de cette attaque.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "GMA Network",
+   "lien": "https://www.gmanetwork.com/news/topstories/regions/1013713/navy-pnp-hunt-down-suspects-in-cotabato-chapel-blast-that-killed-marine/story/",
+   "autres_liens": [
+    {
+     "media": "Latest News - Manila Bulletin",
+     "lien": "https://mb.com.ph/article/10949810/philippines/national/marines-police-vow-justice-after-death-of-soldier-in-cotabato-chapel-bombing"
+    },
+    {
+     "media": "联合日报",
+     "lien": "https://uniteddaily.my/en/84fd5e8d-f4f0-41d5-a19b-172de47b4f26/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%A3%89%E5%85%B0%E8%80%81%E5%B2%9B%E7%82%B8%E5%BC%B9%E8%A2%AD%E5%87%BB%E8%87%B4%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E5%91%981%E6%AD%BB1%E4%BC%A4"
+    }
+   ],
+   "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Un homme arrêté après des tirs lors d'une fête à Zamboanga del Sur",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Molave, Zamboanga del Sur",
+   "lat": 8.0833,
+   "lng": 123.3833,
+   "resume": "Un homme de 61 ans a été arrêté vendredi après avoir prétendument tiré avec une arme à feu pour disperser une fête de Noël bruyante fréquentée par des étudiants à Molave. L'incident s'est produit vers 0h45 selon la police provinciale.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Inquirer News",
+   "lien": "https://newsinfo.inquirer.net/2363306/man-held-for-firing-gun-at-noisy-zamboanga-sur-christmas-party",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-25",
    "statut": "à vérifier"
   }
  ]

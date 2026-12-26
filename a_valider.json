@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-25",
+ "mise_a_jour": "2026-12-26",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -1215,6 +1215,76 @@
    "lien": "https://newsinfo.inquirer.net/2363306/man-held-for-firing-gun-at-noisy-zamboanga-sur-christmas-party",
    "autres_liens": [],
    "ajoute_le": "2026-12-25",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-22",
+   "date_incertaine": false,
+   "titre": "Attentat à la bombe près d'une chapelle à Cotabato City",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato City",
+   "lat": 7.2222,
+   "lng": 124.2444,
+   "resume": "Un attentat à la bombe survenu mardi près d'une chapelle catholique à Cotabato City a entraîné la mort d'un membre des Marines philippins et a blessé son compagnon. Le maire de la ville et le ministère de l'Intérieur et du Gouvernement local de la BARMM mènent une enquête pour retrouver les suspects.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "philstar.com - RSS Nation",
+   "lien": "https://www.philstar.com/nation/2026/12/26/2579253/barmm-cotabato-city-seek-leads-marine-bombing",
+   "autres_liens": [
+    {
+     "media": "Philstar.com",
+     "lien": "https://www.philstar.com/nation/2026/12/26/2579253/barmm-cotabato-city-seek-leads-marine-bombing/amp/"
+    },
+    {
+     "media": "astig.ph",
+     "lien": "https://astig.ph/cotabato-chapel-blast-navy-pnp-manhunt-tura-2026/"
+    },
+    {
+     "media": "The Manila Times",
+     "lien": "https://www.manilatimes.net/2026/12/25/regions/1-marine-killed-1-wounded-in-cotabato-city-chapel-blast/2497587"
+    }
+   ],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-26",
+   "date_incertaine": false,
+   "titre": "Patrouilles de la Garde côtière chinoise au récif Sabina",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif Sabina",
+   "lat": 9.8733,
+   "lng": 116.3117,
+   "resume": "La Garde côtière chinoise a mis en avant ses patrouilles de routine menées au niveau du récif Sabina, soulignant ainsi sa présence dans ces eaux contestées.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "联合早报",
+   "lien": "https://www.zaobao.com.sg/en/news/china/china-coast-guard-highlights-routine-patrols-sabina-shoal-underscoring-presence-disputed-waters",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-25",
+   "date_incertaine": false,
+   "titre": "Chasse aux suspects après l'attentat à la chapelle de Cotabato",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Cotabato",
+   "lat": null,
+   "lng": null,
+   "resume": "La marine et la police philippines traquent les suspects d'un attentat à la bombe contre une chapelle à Cotabato. L'explosion a causé la mort du marine Pvt. Johnymar Tura et a blessé le sergent Basinga.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "PhilNews",
+   "lien": "https://philnews.ph/2026/12/25/navy-pnp-hunt-cotabato-chapel-blast-suspects-killed-marine-identified-as-pvt-johnymar-tura-sgt-basinga-wounded/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-26",
    "statut": "à vérifier"
   }
  ]

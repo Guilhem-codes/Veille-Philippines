@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-26",
+ "mise_a_jour": "2026-12-27",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -1285,6 +1285,25 @@
    "lien": "https://philnews.ph/2026/12/25/navy-pnp-hunt-cotabato-chapel-blast-suspects-killed-marine-identified-as-pvt-johnymar-tura-sgt-basinga-wounded/",
    "autres_liens": [],
    "ajoute_le": "2026-12-26",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-24",
+   "date_incertaine": false,
+   "titre": "Sauvetage d'un enfant pris en otage à Quezon City",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "Quezon City",
+   "lat": 14.676,
+   "lng": 121.0437,
+   "resume": "La police de Quezon City est intervenue pour sauver un garçon de six ans retenu en otage par un homme armé de ciseaux le soir du réveillon de Noël. L'opération s'est déroulée à l'angle de l'avenue Mindanao et de la route 3 dans le Barangay Proj. Le chef de la police nationale philippine, le général Jose Melencio C. Nartatez Jr., a félicité les policiers pour leur intervention rapide.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "Latest News - Manila Bulletin",
+   "lien": "https://mb.com.ph/article/10949975/philippines/national/matikas-ang-mga-pulis-kyusi-nartatez-praises-qc-cops-for-saving-young-boy-from-hostage-taker-on-christmas-eve",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-27",
    "statut": "à vérifier"
   }
  ]

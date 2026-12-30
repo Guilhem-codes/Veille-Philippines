@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-29",
+ "mise_a_jour": "2026-12-30",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -1456,6 +1456,184 @@
    "lien": "https://manilastandard.net/news/two-chinese-ships-sighted-during-phusaustralia-drills",
    "autres_liens": [],
    "ajoute_le": "2026-12-28",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Patrouilles navales et aériennes de la Chine près du récif de Scarborough",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "L'armée chinoise a mené des patrouilles navales et aériennes autour du récif disputé de Scarborough. La marine et les gardes-côtes chinois ont patrouillé conjointement dans la zone.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Reuters",
+   "lien": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/",
+   "autres_liens": [
+    {
+     "media": "TV5 Kapatid Network",
+     "lien": "https://news.tv5.com.ph/breaking/read/china-holds-naval-air-patrols-around-disputed-scarborough-shoal"
+    },
+    {
+     "media": "astig.ph",
+     "lien": "https://astig.ph/china-navy-coast-guard-patrols-scarborough-shoal-dec-30-2026/"
+    }
+   ],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Patrouilles navales et aériennes de la Chine près de Scarborough",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "L'armée chinoise a mené des patrouilles navales et aériennes de préparation au combat autour du récif disputé de Scarborough en mer de Chine méridionale. Ces opérations interviennent dans un contexte de tensions persistantes dans la zone.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "ClashReport",
+   "lien": "https://clashreport.com/defense/articles/china-patrols-disputed-scarborough-shoal-to-counter-provocative-acts-dnceksooh6o",
+   "autres_liens": [
+    {
+     "media": "BusinessToday Malaysia",
+     "lien": "https://www.businesstoday.com.my/2026/12/30/china-conducts-military-readiness-patrols-around-disputed-scarborough-shoal/"
+    },
+    {
+     "media": "The Jakarta Post",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUFXS2dJMkFJZjBtT29lRG1FZGpJeVRpOVRtZllJTVd6UlhSLVlhTzhGS0tNU2NLam1yRzhmclh5ei1CSzB2SkdTUGZsT3VmaUtpRHlTdkZ6d0c3YmVnNVNuRjhiTGlXc0hoNFN5bEhvRkdUNVpqbVRrMWZPbmRGTUd1VmVCak9aRjNYZ2p3NkNKQWZfMkYtME85YUZHbVl5N050WFJZSGVuUUJ0bjVxWg?oc=5"
+    },
+    {
+     "media": "Latest news from Azerbaijan",
+     "lien": "https://news.az/news/china-conducts-naval-air-patrols-around-scarborough-shoal"
+    },
+    {
+     "media": "Internazionale",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0pQNTBORmZmZ2VWeEU2NUZkcnVkQnJSaWtDaHVrU0ZKZlNmSTR3UkUyTWxhUko5ZFUzTUdJUnJTMzluUXVoRFplQUtDSWpwYU1YTFBqTGFxclA2WXlLb210UUlHZjY0Z2dwdy11MzJxaTNLTm15OFl4QmtvaHdJbDRjakNDRG9DcTVNS19tNFl4UEpHblVCbk9IT1FhYmhTd2thakltMFdSR3Q0S0o0WVVrTllGS29aOExVOWdidnlIV0xXYWc?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Rapport chinois sur les actions philippines en mer de Chine",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Chine",
+   "lat": null,
+   "lng": null,
+   "resume": "Un rapport publié par China Daily affirme que les actions des Philippines en mer de Chine méridionale aggravent les tensions régionales.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Xckc3UDRIZF9Yc0VJd05hZ2l5NG5UNWxkN2E5YnhXTm5KdWxPMUhlQUZrNzNqVXgtdTgtN2NsbjNWWEF6MjhxcEdCYUt6c1Z1UWhFMkhaR21sRmd2dTRwd0oyNTdBVVNjbEdEWEhHRW5IanJRRFRkS0VaZnFzdw?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Navire de recherche chinois repéré près de l'île Pag-asa",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Île Pag-asa",
+   "lat": 11.05,
+   "lng": 114.29,
+   "resume": "Les Gardes-côtes philippins (PCG) ont repéré un navire de recherche chinois naviguant à proximité de l'île de Pag-asa (Thitu) en mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Manila Standard",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV292SVVEdnVFanJOVGJ6UHRYcWNIdEc2WUlpeGsxMmtOak9PUldoT01IOVIzbXVhR0FSaFI3ZGN6dS1OVUxiTDNTdTdRVTRzcHJUM0R5OEZSa0VEalRUU3pQT0RJbWNsazVqd3RTdTYweUhVU1dMcTVrNVZnRUZxdXFhcExuLTFSSDJkMUVnMkw?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-29",
+   "date_incertaine": false,
+   "titre": "Passage du porte-avions chinois Liaoning dans le détroit de Basilan",
+   "cat": "militaire",
+   "impact": 2,
+   "lieu": "Détroit de Basilan",
+   "lat": 6.67,
+   "lng": 122.0,
+   "resume": "Le porte-avions chinois Liaoning a navigué à deux reprises à travers le détroit de Basilan aux Philippines. Ce passage met en lumière l'émergence d'une route méridionale à travers la première chaîne d'îles et la capacité de Pékin à maintenir des opérations prolongées en mer.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "The Diplomat",
+   "lien": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-27",
+   "date_incertaine": false,
+   "titre": "Déclaration de la Chine concernant les interventions des États-Unis",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": null,
+   "lat": null,
+   "lng": null,
+   "resume": "La Chine a déclaré que les États-Unis n'avaient « aucun droit d'intervenir » dans les différends en mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "New Age BD",
+   "lien": "https://www.newagebd.net/post/asia/243116/articlelist/112/new-age-business-magazine",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Patrouille de préparation au combat de l'armée chinoise au récif de Scarborough",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "L'armée chinoise a mené sa dernière patrouille de préparation au combat de l'année au niveau du récif de Scarborough en mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "联合早报",
+   "lien": "https://www.zaobao.com.sg/en/news/china/chinese-military-conducts-final-combat-readiness-patrol-year-scarborough-shoal",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-28",
+   "date_incertaine": false,
+   "titre": "Détection d'un grand navire chinois au récif Sabina",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif Sabina",
+   "lat": 9.725,
+   "lng": 119.525,
+   "resume": "Un grand navire chinois, qualifié de monstre, a été détecté par les autorités aux abords du récif Sabina en mer de Chine méridionale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Manila Standard",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1czZFEyMWVGYVg4dDROVFZxRDd2bG94cWZCRTF0cHA4LVkyWlNNTWlXV1NwOFM4VERva09lZXhOOVMwa3RYQzBORUxKS21mMHVCSFRsb1EyYVBLSGU2bWVscXBiZGFPVnFCemE5aGR3RkRFUS1mMV9oSUp6MnBEUE5R?oc=5",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-30",
    "statut": "à vérifier"
   }
  ]

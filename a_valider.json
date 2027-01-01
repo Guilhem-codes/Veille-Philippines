@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-31",
+ "mise_a_jour": "2027-01-01",
  "propositions": [
   {
    "date": "2026-12-12",
@@ -1755,6 +1755,111 @@
    "lien": "https://economictimes.indiatimes.com/et-tv/137158021",
    "autres_liens": [],
    "ajoute_le": "2026-12-31",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-30",
+   "date_incertaine": false,
+   "titre": "Patrouilles navales et aériennes chinoises près de Scarborough",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.15,
+   "lng": 117.75,
+   "resume": "L'ambassade de Chine a déclaré sur Facebook que des patrouilles navales et aériennes ont été menées autour du récif de Panatag (Scarborough) mercredi dernier. Le commodore Jay Tarriela a rejeté cette revendication chinoise concernant ces patrouilles.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/PhilippineSTAR/photos/china-carried-out-naval-and-air-patrols-around-panatag-scarborough-shoal-last-we/1760787829418422/",
+   "autres_liens": [
+    {
+     "media": "The Manila Times",
+     "lien": "https://www.manilatimes.net/2027/01/01/news/national/chinese-step-up-patrols-near-scarborough-shoal/2499622"
+    }
+   ],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": true,
+   "titre": "Refus de la Chine d'endosser la responsabilité de l'incident d'Ayungin",
+   "cat": "diplo",
+   "impact": 1,
+   "lieu": "Récif Ayungin",
+   "lat": 9.7167,
+   "lng": 115.5167,
+   "resume": "La Chine refuse de prendre la responsabilité de l'incident survenu le 17 juin au niveau du récif Ayungin et refuse de payer pour les dommages causés.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Manila Standard",
+   "lien": "https://manilastandard.net/national/china-refuses-to-take-responsibility-over-june-17-ayungin-shoal-incident-wont-pay-for-damages",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": true,
+   "titre": "Sécurité renforcée à Maguindanao après une embuscade meurtrière contre des policiers",
+   "cat": "terrestre",
+   "impact": 3,
+   "lieu": "Maguindanao",
+   "lat": null,
+   "lng": null,
+   "resume": "La sécurité a été renforcée dans la province de Maguindanao suite à une embuscade qui a coûté la vie à cinq policiers.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Manila Standard",
+   "lien": "https://manilastandard.net/news/maguindanao-security-heightened-after-ambush-slay-of-5-cops",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": true,
+   "titre": "Fusillade dans le Sud Cotabato",
+   "cat": "terrestre",
+   "impact": 2,
+   "lieu": "South Cotabato",
+   "lat": null,
+   "lng": null,
+   "resume": "Un étudiant a réussi à sauver 30 de ses camarades de classe lors d'une fusillade survenue dans le South Cotabato, selon le DSWD.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Manila Standard",
+   "lien": "https://manilastandard.net/crime/courts/dswd-student-saves-30-classmates-in-south-cotabato-shooting",
+   "autres_liens": [],
+   "ajoute_le": "2027-01-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-31",
+   "date_incertaine": false,
+   "titre": "Patrouilles accrues de la Chine près de Scarborough Shoal",
+   "cat": "incident",
+   "impact": 1,
+   "lieu": "Récif de Scarborough",
+   "lat": 15.1503,
+   "lng": 117.75,
+   "resume": "La Chine a intensifié ses patrouilles de garde-côtes et militaires autour de Bajo de Masinloc, également connu sous le nom de récif de Scarborough, dans la mer de Chine méridionale. Les forces maritimes, navales et aériennes mènent des opérations distinctes dans ces eaux disputées.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "LinkedIn",
+   "lien": "https://www.linkedin.com/posts/the-manila-times_china-has-stepped-up-coast-guard-and-military-activity-7544454238349905920-x4x3",
+   "autres_liens": [
+    {
+     "media": "LinkedIn",
+     "lien": "https://www.linkedin.com/posts/the-manila-times_china-steps-up-coast-guard-military-patrols-activity-7544402487252996096-GaO-"
+    }
+   ],
+   "ajoute_le": "2027-01-01",
    "statut": "à vérifier"
   }
  ]
